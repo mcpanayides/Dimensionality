@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 435" font-family="Segoe UI, Arial, sans-serif">
+<title>A traveller in ordinary space, wrapped in a massless layer</title>
+<rect width="900" height="435" fill="#0d0f17"/>
+<circle cx="260" cy="210" r="150" fill="#151a26" stroke="#ff9e40" stroke-width="22"/>
+<circle cx="260" cy="180" r="15" fill="#ffffff"/>
+<path d="M238 262v-42a14 14 0 0 1 14 -14h16a14 14 0 0 1 14 14v42z" fill="#ffffff"/>
+<line x1="284" y1="225" x2="520" y2="225" stroke="#ffffff" stroke-width="1.5"/>
+<text x="530" y="222" fill="#ffffff" font-size="17" text-anchor="start">Traveller: ordinary space, atoms intact</text>
+<text x="530" y="245" fill="#4dbff2" font-size="16" text-anchor="start">1 year passes</text>
+<line x1="384" y1="125" x2="520" y2="105" stroke="#ff9e40" stroke-width="1.5"/>
+<text x="530" y="102" fill="#ff9e40" font-size="17" text-anchor="start">Massless layer: Higgs field off</text>
+<text x="530" y="125" fill="#8c99ad" font-size="16" text-anchor="start">under 1 mm thick, about 170 Earths</text>
+<line x1="400" y1="330" x2="520" y2="340" stroke="#8c99ad" stroke-width="1.5"/>
+<text x="530" y="337" fill="#ffffff" font-size="17" text-anchor="start">Outside</text>
+<text x="530" y="360" fill="#4dbff2" font-size="16" text-anchor="start">2 years pass</text>
+<text x="260" y="410" fill="#8c99ad" font-size="15" text-anchor="middle">Not to scale: the real layer would be far thinner</text>
+</svg>

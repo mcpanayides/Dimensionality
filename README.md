@@ -10,6 +10,8 @@ Thought analysis on how different dimensions work on different axial planes, as 
 4. [Snapshots, and a portal through time](notes/04-snapshots-and-time-portals.md)
 5. [Are black holes breaches in time?](notes/05-black-holes-as-breaches.md)
 6. [Offset lives, and a pocket to travel in](notes/06-offset-lives-and-pockets.md)
+7. [A bubble with no mass](notes/07-a-bubble-with-no-mass.md)
+8. [A bubble inside a bubble](notes/08-a-bubble-inside-a-bubble.md)
 
 ## Viewer
 

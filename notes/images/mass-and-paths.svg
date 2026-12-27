@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="Segoe UI, Arial, sans-serif">
+<title>How mass decides which paths through spacetime are open</title>
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8c99ad"/></marker></defs>
+<rect width="900" height="460" fill="#0d0f17"/>
+<line x1="300" y1="400" x2="300" y2="60" stroke="#8c99ad" stroke-width="2" marker-end="url(#g)"/>
+<text x="290" y="72" fill="#8c99ad" font-size="16" text-anchor="end">time</text>
+<line x1="300" y1="400" x2="850" y2="400" stroke="#8c99ad" stroke-width="2" marker-end="url(#g)"/>
+<text x="850" y="426" fill="#8c99ad" font-size="16" text-anchor="end">space</text>
+<line x1="300" y1="400" x2="400" y2="100" stroke="#4dbff2" stroke-width="4" />
+<text x="400" y="88" fill="#4dbff2" font-size="17" text-anchor="middle">with mass: time passes</text>
+<line x1="300" y1="400" x2="600" y2="100" stroke="#ff9e40" stroke-width="4" />
+<text x="614" y="106" fill="#ff9e40" font-size="17" text-anchor="start">no mass: no time passes</text>
+<line x1="300" y1="400" x2="760" y2="270" stroke="#8c99ad" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="770" y="228" fill="#8c99ad" font-size="16" text-anchor="middle">faster than light:</text>
+<text x="770" y="250" fill="#8c99ad" font-size="16" text-anchor="middle">zero mass is not enough</text>
+<circle cx="300" cy="400" r="7" fill="#ffffff"/>
+<text x="285" y="426" fill="#ffffff" font-size="17" text-anchor="end">start</text>
+</svg>
