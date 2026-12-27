@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 595" font-family="Segoe UI, Arial, sans-serif">
+<title>Slices of a body as it crosses our space</title>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff9e40"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8c99ad"/></marker></defs>
+<rect width="900" height="595" fill="#0d0f17"/>
+<text x="170" y="40" fill="#ffffff" font-size="20" text-anchor="middle">Legs crossing</text>
+<g fill="#ff9e40" fill-opacity="0.45">
+<path d="M130 140a20 20 0 0 1 20 -20h40a20 20 0 0 1 20 20v160h-26v-80h-28v80h-26z"/>
+<circle cx="170" cy="90" r="24"/></g>
+<line x1="60" y1="260" x2="280" y2="260" stroke="#8c99ad" stroke-width="2" />
+<line x1="60" y1="530" x2="280" y2="530" stroke="#8c99ad" stroke-width="1" />
+<line x1="130" y1="260" x2="156" y2="260" stroke="#4dbff2" stroke-width="6" />
+<line x1="130" y1="530" x2="156" y2="530" stroke="#4dbff2" stroke-width="6" />
+<line x1="184" y1="260" x2="210" y2="260" stroke="#4dbff2" stroke-width="6" />
+<line x1="184" y1="530" x2="210" y2="530" stroke="#4dbff2" stroke-width="6" />
+<text x="170" y="565" fill="#4dbff2" font-size="18" text-anchor="middle">two separate pieces</text>
+<text x="450" y="40" fill="#ffffff" font-size="20" text-anchor="middle">Body crossing</text>
+<g fill="#ff9e40" fill-opacity="0.45">
+<path d="M410 230a20 20 0 0 1 20 -20h40a20 20 0 0 1 20 20v160h-26v-80h-28v80h-26z"/>
+<circle cx="450" cy="180" r="24"/></g>
+<line x1="340" y1="260" x2="560" y2="260" stroke="#8c99ad" stroke-width="2" />
+<line x1="340" y1="530" x2="560" y2="530" stroke="#8c99ad" stroke-width="1" />
+<line x1="410" y1="260" x2="490" y2="260" stroke="#4dbff2" stroke-width="6" />
+<line x1="410" y1="530" x2="490" y2="530" stroke="#4dbff2" stroke-width="6" />
+<text x="450" y="565" fill="#4dbff2" font-size="18" text-anchor="middle">one large piece</text>
+<text x="730" y="40" fill="#ffffff" font-size="20" text-anchor="middle">Head crossing</text>
+<g fill="#ff9e40" fill-opacity="0.45">
+<path d="M690 310a20 20 0 0 1 20 -20h40a20 20 0 0 1 20 20v160h-26v-80h-28v80h-26z"/>
+<circle cx="730" cy="260" r="24"/></g>
+<line x1="620" y1="260" x2="840" y2="260" stroke="#8c99ad" stroke-width="2" />
+<line x1="620" y1="530" x2="840" y2="530" stroke="#8c99ad" stroke-width="1" />
+<line x1="706" y1="260" x2="754" y2="260" stroke="#4dbff2" stroke-width="6" />
+<line x1="706" y1="530" x2="754" y2="530" stroke="#4dbff2" stroke-width="6" />
+<text x="730" y="565" fill="#4dbff2" font-size="18" text-anchor="middle">one small piece</text>
+<text x="60" y="252" fill="#8c99ad" font-size="14" text-anchor="start">our space</text>
+<text x="60" y="520" fill="#8c99ad" font-size="14" text-anchor="start">what we see</text>
+</svg>

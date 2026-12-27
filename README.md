@@ -8,6 +8,8 @@ Thought analysis on how different dimensions work on different axial planes, as 
 2. [A fourth direction that isn't time](notes/02-a-fourth-direction.md)
 3. [Could ghosts be fourth-dimensional visitors?](notes/03-ghosts-as-visitors.md)
 4. [Snapshots, and a portal through time](notes/04-snapshots-and-time-portals.md)
+5. [Are black holes breaches in time?](notes/05-black-holes-as-breaches.md)
+6. [Offset lives, and a pocket to travel in](notes/06-offset-lives-and-pockets.md)
 
 ## Viewer
 

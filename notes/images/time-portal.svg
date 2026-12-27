@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" font-family="Segoe UI, Arial, sans-serif">
+<title>A wormhole turned into a time portal</title>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff9e40"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8c99ad"/></marker></defs>
+<rect width="900" height="620" fill="#0d0f17"/>
+<line x1="260" y1="540" x2="260" y2="70" stroke="#4dbff2" stroke-width="4" />
+<text x="248" y="570" fill="#4dbff2" font-size="18" text-anchor="end">A stays home</text>
+<path d="M300 540L518 320L300 100" fill="none" stroke="#ff9e40" stroke-width="4" />
+<text x="312" y="570" fill="#ff9e40" font-size="18" text-anchor="start">B travels at 0.99c</text>
+<text x="532" y="314" fill="#ff9e40" font-size="18" text-anchor="start">B turns round</text>
+<text x="532" y="338" fill="#8c99ad" font-size="16" text-anchor="start">home clock 5.0 years, B clock 0.7</text>
+<path d="M300 100C120 60 60 478 250 478" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="8 7"/>
+<circle cx="300" cy="100" r="8" fill="#ffffff"/>
+<circle cx="260" cy="478" r="8" fill="#ffffff"/>
+<text x="350" y="96" fill="#ffffff" font-size="18" text-anchor="start">Step into B</text>
+<text x="350" y="120" fill="#8c99ad" font-size="16" text-anchor="start">home clock 10.0 years, B clock 1.4</text>
+<text x="244" y="506" fill="#ffffff" font-size="18" text-anchor="end">Come out of A, year 1.4</text>
+<line x1="840" y1="540" x2="840" y2="80" stroke="#8c99ad" stroke-width="2" marker-end="url(#ag)"/>
+<text x="826" y="90" fill="#8c99ad" font-size="16" text-anchor="end">time at home</text>
+</svg>

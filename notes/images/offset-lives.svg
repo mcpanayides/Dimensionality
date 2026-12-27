@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" font-family="Segoe UI, Arial, sans-serif">
+<title>Copies of one life, each offset in time</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff9e40"/></marker></defs>
+<rect width="900" height="440" fill="#0d0f17"/>
+<line x1="520" y1="60" x2="520" y2="370" stroke="#8c99ad" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="520" y="45" fill="#8c99ad" font-size="17" text-anchor="middle">one shared moment</text>
+<line x1="200" y1="95" x2="630" y2="95" stroke="#4dbff2" stroke-width="4"/>
+<circle cx="200" cy="95" r="6" fill="#4dbff2"/>
+<circle cx="630" cy="95" r="6" fill="#4dbff2"/>
+<circle cx="520" cy="95" r="8" fill="#4dbff2"/>
+<text x="30" y="101" fill="#4dbff2" font-size="17" text-anchor="start">2 ahead</text>
+<text x="200" y="79" fill="#8c99ad" font-size="15" text-anchor="middle">born</text>
+<text x="630" y="79" fill="#8c99ad" font-size="15" text-anchor="middle">dies</text>
+<line x1="250" y1="155" x2="680" y2="155" stroke="#4dbff2" stroke-width="4"/>
+<circle cx="250" cy="155" r="6" fill="#4dbff2"/>
+<circle cx="680" cy="155" r="6" fill="#4dbff2"/>
+<circle cx="520" cy="155" r="8" fill="#4dbff2"/>
+<text x="30" y="161" fill="#4dbff2" font-size="17" text-anchor="start">1 ahead</text>
+<line x1="300" y1="215" x2="730" y2="215" stroke="#ffffff" stroke-width="4"/>
+<circle cx="300" cy="215" r="6" fill="#ffffff"/>
+<circle cx="730" cy="215" r="6" fill="#ffffff"/>
+<circle cx="520" cy="215" r="8" fill="#ff9e40"/>
+<text x="30" y="221" fill="#ffffff" font-size="17" text-anchor="start">you</text>
+<line x1="350" y1="275" x2="780" y2="275" stroke="#4dbff2" stroke-width="4"/>
+<circle cx="350" cy="275" r="6" fill="#4dbff2"/>
+<circle cx="780" cy="275" r="6" fill="#4dbff2"/>
+<circle cx="520" cy="275" r="8" fill="#4dbff2"/>
+<text x="30" y="281" fill="#4dbff2" font-size="17" text-anchor="start">1 behind</text>
+<line x1="400" y1="335" x2="830" y2="335" stroke="#4dbff2" stroke-width="4"/>
+<circle cx="400" cy="335" r="6" fill="#4dbff2"/>
+<circle cx="830" cy="335" r="6" fill="#4dbff2"/>
+<circle cx="520" cy="335" r="8" fill="#4dbff2"/>
+<text x="30" y="341" fill="#4dbff2" font-size="17" text-anchor="start">2 behind</text>
+<path d="M530 208C580 190 580 125 532 103" fill="none" stroke="#ff9e40" stroke-width="3" marker-end="url(#a)"/>
+<text x="580" y="131" fill="#ff9e40" font-size="16" text-anchor="start">step across to an older you</text>
+<text x="450" y="415" fill="#8c99ad" font-size="15" text-anchor="middle">Offsets are drawn much larger than one second</text>
+</svg>

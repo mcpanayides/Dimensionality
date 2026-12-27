@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Segoe UI, Arial, sans-serif">
+<title>Leaving a sealed room by moving along w</title>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff9e40"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8c99ad"/></marker></defs>
+<rect width="900" height="400" fill="#0d0f17"/>
+<line x1="60" y1="270" x2="840" y2="270" stroke="#8c99ad" stroke-width="3" />
+<text x="840" y="300" fill="#8c99ad" font-size="18" text-anchor="end">our space</text>
+<line x1="60" y1="270" x2="60" y2="70" stroke="#8c99ad" stroke-width="2" marker-end="url(#ag)"/>
+<text x="76" y="82" fill="#8c99ad" font-size="20" text-anchor="start">w</text>
+<line x1="300" y1="270" x2="600" y2="270" stroke="#4dbff2" stroke-width="6" />
+<circle cx="300" cy="270" r="9" fill="#ffffff"/>
+<circle cx="600" cy="270" r="9" fill="#ffffff"/>
+<text x="300" y="310" fill="#ffffff" font-size="18" text-anchor="middle">wall</text>
+<text x="600" y="310" fill="#ffffff" font-size="18" text-anchor="middle">wall</text>
+<text x="450" y="310" fill="#4dbff2" font-size="18" text-anchor="middle">sealed room</text>
+<path d="M450 262 C450 90 730 90 730 256" fill="none" stroke="#ff9e40" stroke-width="4" marker-end="url(#ao)"/>
+<circle cx="450" cy="270" r="7" fill="#ff9e40"/>
+<text x="590" y="105" fill="#ff9e40" font-size="18" text-anchor="middle">around the wall, not through it</text>
+<text x="450" y="370" fill="#8c99ad" font-size="16" text-anchor="middle">All three of our directions are squashed into the horizontal line</text>
+</svg>

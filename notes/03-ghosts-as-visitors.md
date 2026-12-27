@@ -24,6 +24,8 @@ Two things can share a space and hardly affect each other. The human and the ato
 
 **The shape is wrong.** We would see a 3D slice of a 4D body. By comparison, a person stepping through a flat world would appear there as separate outlines that merge, split and change size. A visitor should look like shifting, disconnected blobs, not a human figure in clothes.
 
+![A body crossing our space, seen first as two pieces, then one large piece, then one small piece](images/visitor-slices.svg)
+
 ## Where that leaves it
 
 The geometry allows visitors like this. That isn't evidence that they exist, or that ghosts are an example. There is no reliable evidence for ghosts, and reported sightings have ordinary candidates such as sleep paralysis, suggestion and tricks of low light.

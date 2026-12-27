@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Segoe UI, Arial, sans-serif">
+<title>Two observers disagree about now</title>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff9e40"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8c99ad"/></marker></defs>
+<rect width="900" height="520" fill="#0d0f17"/>
+<line x1="300" y1="480" x2="300" y2="80" stroke="#4dbff2" stroke-width="3" />
+<line x1="228" y1="480" x2="388" y2="80" stroke="#ff9e40" stroke-width="3" />
+<line x1="80" y1="300" x2="820" y2="300" stroke="#4dbff2" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="80" y1="388" x2="820" y2="92" stroke="#ff9e40" stroke-width="2" stroke-dasharray="8 7"/>
+<circle cx="300" cy="300" r="7" fill="#ffffff"/>
+<circle cx="700" cy="220" r="9" fill="#ffffff"/>
+<text x="700" y="252" fill="#ffffff" font-size="18" text-anchor="middle">a distant event</text>
+<text x="288" y="70" fill="#4dbff2" font-size="18" text-anchor="end">standing still</text>
+<text x="400" y="70" fill="#ff9e40" font-size="18" text-anchor="start">moving</text>
+<text x="820" y="326" fill="#4dbff2" font-size="18" text-anchor="end">blue's now</text>
+<text x="810" y="80" fill="#ff9e40" font-size="18" text-anchor="end">orange's now</text>
+<text x="314" y="330" fill="#ffffff" font-size="16" text-anchor="start">they pass here</text>
+<line x1="60" y1="480" x2="60" y2="90" stroke="#8c99ad" stroke-width="2" marker-end="url(#ag)"/>
+<text x="74" y="100" fill="#8c99ad" font-size="16" text-anchor="start">time</text>
+<line x1="60" y1="480" x2="840" y2="480" stroke="#8c99ad" stroke-width="2" marker-end="url(#ag)"/>
+<text x="840" y="506" fill="#8c99ad" font-size="16" text-anchor="end">space</text>
+<text x="570" y="430" fill="#ffffff" font-size="16" text-anchor="middle">The event has already happened by orange, but not yet by blue</text>
+</svg>

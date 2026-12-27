@@ -17,6 +17,12 @@ Zero. The number of dimensions is how many independent directions there are to m
 
 Each row is the one above it, swept in a new direction. Drag a vertex to get an edge, drag an edge to get a face, and drag a face to get a solid.
 
+Sweeping copies every corner and joins each one to its copy. So after n sweeps:
+
+$$\text{corners} = 2^n \qquad \text{edges} = n \cdot 2^{n-1}$$
+
+That gives 1 corner for a point, 2 for a line, 4 for a square and 8 for a cube. Nothing in the pattern stops at 3. A fourth sweep gives 16 corners and 32 edges.
+
 ## Being a point, and being somewhere
 
 A vertex has x, y and z coordinates, which seems to give it three dimensions. Those numbers belong to the scene around it, not to the vertex. So there are two things to keep apart:
