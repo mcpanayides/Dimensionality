@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="Segoe UI, Arial, sans-serif">
+<title>Layers of the hull wall, from outer skin to cabin</title>
+<rect width="900" height="500" fill="#0d0f17"/>
+<rect x="120" y="130" width="40" height="240" fill="#ffffff"/>
+<rect x="160" y="130" width="30" height="240" fill="#c9a0ff"/>
+<rect x="190" y="130" width="120" height="240" fill="#ff9e40"/>
+<rect x="310" y="130" width="200" height="240" fill="#2a3245"/>
+<rect x="510" y="130" width="50" height="240" fill="#4dbff2"/>
+<rect x="560" y="130" width="230" height="240" fill="#151a26"/>
+<rect x="205" y="155" width="90" height="12" rx="6" fill="#0d0f17"/>
+<rect x="205" y="205" width="90" height="12" rx="6" fill="#0d0f17"/>
+<rect x="205" y="255" width="90" height="12" rx="6" fill="#0d0f17"/>
+<rect x="205" y="305" width="90" height="12" rx="6" fill="#0d0f17"/>
+<rect x="205" y="340" width="90" height="12" rx="6" fill="#0d0f17"/>
+<path d="M 640 311 H 290" stroke="#ff9e40" stroke-width="10" fill="none"/><rect x="620" y="275" width="130" height="72" rx="8" fill="#2a3245" stroke="#ff9e40" stroke-width="2"/><text x="685" y="317" fill="#ffffff" font-size="17" text-anchor="middle">reactor</text><text x="675" y="205" fill="#ffffff" font-size="17" text-anchor="middle">cabin, about 20 °C</text>
+<line x1="140" y1="130" x2="110" y2="88" stroke="#ffffff" stroke-width="1.5"/><text x="110" y="60" fill="#ffffff" font-size="16" text-anchor="middle">White ceramic skin</text><text x="110" y="80" fill="#8c99ad" font-size="15" text-anchor="middle">lets the field out</text>
+<line x1="250" y1="130" x2="300" y2="88" stroke="#ff9e40" stroke-width="1.5"/><text x="300" y="60" fill="#ff9e40" font-size="16" text-anchor="middle">Carbon fibre ceramic</text><text x="300" y="80" fill="#8c99ad" font-size="15" text-anchor="middle">with heat pipes inside</text>
+<line x1="535" y1="130" x2="535" y2="88" stroke="#4dbff2" stroke-width="1.5"/><text x="535" y="60" fill="#4dbff2" font-size="16" text-anchor="middle">Carbon fibre shell</text><text x="535" y="80" fill="#8c99ad" font-size="15" text-anchor="middle">holds the pressure</text>
+<line x1="175" y1="370" x2="175" y2="400" stroke="#c9a0ff" stroke-width="1.5"/><text x="175" y="420" fill="#c9a0ff" font-size="16" text-anchor="middle">Field emitter</text><text x="175" y="440" fill="#8c99ad" font-size="15" text-anchor="middle">works hot</text>
+<line x1="410" y1="370" x2="410" y2="400" stroke="#ffffff" stroke-width="1.5"/><text x="410" y="420" fill="#ffffff" font-size="16" text-anchor="middle">Insulation</text><text x="410" y="440" fill="#8c99ad" font-size="15" text-anchor="middle">air pumped out</text>
+<text x="685" y="420" fill="#ff9e40" font-size="16" text-anchor="middle">Reactor heat goes straight to the skin</text><text x="685" y="440" fill="#8c99ad" font-size="15" text-anchor="middle">without warming the cabin</text><text x="60" y="255" fill="#8c99ad" font-size="16" text-anchor="middle">outside</text><text x="450" y="482" fill="#8c99ad" font-size="15" text-anchor="middle">Not to scale</text></svg>

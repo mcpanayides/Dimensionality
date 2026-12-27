@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Segoe UI, Arial, sans-serif">
+<title>Energies involved in a jump, on a scale of powers of ten</title>
+<rect width="900" height="470" fill="#0d0f17"/>
+<line x1="543" y1="52" x2="543" y2="420" stroke="#8c99ad" stroke-width="2" stroke-dasharray="6 6"/><text x="543" y="38" fill="#8c99ad" font-size="16" text-anchor="middle">most heat the hull can soak up: 250 million J</text>
+<text x="285" y="85" fill="#ffffff" font-size="16" text-anchor="end">Double bubble, half-speed time</text><line x1="300" y1="80" x2="745" y2="80" stroke="#ff9e40" stroke-width="4"/><circle cx="745" cy="80" r="8" fill="#ff9e40"/>
+<text x="745" y="107" fill="#ff9e40" font-size="16" text-anchor="end">2.7 × 10⁴⁴ J</text>
+<text x="285" y="137" fill="#ffffff" font-size="16" text-anchor="end">Thinnest massless skin</text><line x1="300" y1="132" x2="666" y2="132" stroke="#ff9e40" stroke-width="4"/><circle cx="666" cy="132" r="8" fill="#ff9e40"/>
+<text x="682" y="137" fill="#ff9e40" font-size="16" text-anchor="start">2.4 × 10³⁰ J</text>
+<text x="285" y="189" fill="#ffffff" font-size="16" text-anchor="end">Real 0.78-second dash, top speed</text><line x1="300" y1="184" x2="564" y2="184" stroke="#4dbff2" stroke-width="4"/><circle cx="564" cy="184" r="8" fill="#4dbff2"/>
+<text x="580" y="189" fill="#4dbff2" font-size="16" text-anchor="start">1.2 trillion J</text>
+<text x="285" y="241" fill="#ffffff" font-size="16" text-anchor="end">Climbing 1 kilometre</text><line x1="300" y1="236" x2="539" y2="236" stroke="#4dbff2" stroke-width="4"/><circle cx="539" cy="236" r="8" fill="#4dbff2"/>
+<text x="555" y="241" fill="#4dbff2" font-size="16" text-anchor="start">49 million J</text>
+<text x="285" y="293" fill="#ffffff" font-size="16" text-anchor="end">Pushing the air aside</text><line x1="300" y1="288" x2="535" y2="288" stroke="#4dbff2" stroke-width="4"/><circle cx="535" cy="288" r="8" fill="#4dbff2"/>
+<text x="551" y="293" fill="#4dbff2" font-size="16" text-anchor="start">8 million J</text>
+<text x="285" y="345" fill="#ffffff" font-size="16" text-anchor="end">Choosing where to go</text><line x1="300" y1="340" x2="392" y2="340" stroke="#ffffff" stroke-width="4"/><circle cx="392" cy="340" r="8" fill="#ffffff"/>
+<text x="408" y="345" fill="#ffffff" font-size="16" text-anchor="start">2 × 10⁻¹⁹ J</text>
+<text x="285" y="397" fill="#ffffff" font-size="16" text-anchor="end">Quantum limit on changing at all</text><line x1="300" y1="392" x2="307" y2="392" stroke="#ffffff" stroke-width="4"/><circle cx="307" cy="392" r="8" fill="#ffffff"/>
+<text x="323" y="397" fill="#ffffff" font-size="16" text-anchor="start">2 × 10⁻³⁴ J</text>
+<text x="450" y="450" fill="#8c99ad" font-size="16" text-anchor="middle">The scale runs in powers of ten, so equal steps mean multiplying, not adding</text></svg>

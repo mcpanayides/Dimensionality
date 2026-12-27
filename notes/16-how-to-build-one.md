@@ -24,7 +24,7 @@ Here σ is the stress the material can safely take. For 100 megapascals, it come
 
 **No windows.** Use cameras and radar behind the skin, with screens inside.
 
-**White, not metal.** This matters more than it seems. Radio-frequency fields barely get through metal. At a million cycles a second, they fade within about 0.08 millimetres of aluminium. A field generator inside a metal hull would be trapped. So the hull should be carbon-free where the field comes out, using glass fibre or ceramic, or else the skin itself has to be the emitter.
+**White, not metal.** This matters more than it seems. Radio-frequency fields barely get through metal. At a million cycles a second, they fade within about 0.08 millimetres of aluminium. A field generator inside a metal hull would be trapped. So the hull should be carbon-free where the field comes out, using glass fibre or ceramic, or else the skin itself has to be the emitter. Note 19 has a better hull, made in layers.
 
 ## Part 2: the heat problem
 
@@ -40,9 +40,9 @@ A is the area of the hull, T is its temperature, ε is how well it radiates, and
 | 127 °C | 148 kW |
 | 3,350 °C | 1 GW |
 
-So a cool white craft can only run on about **50 kilowatts**, roughly a small car's engine. The 1,100 GW from note 12 would need a skin at about 20,000 °C, hotter than the surface of the Sun.
+So a cool white craft can only throw away about **50 kilowatts** of waste heat. Its engine can be more powerful than that, but only if almost none of the power ends up as heat inside. If the 1,100 GW from note 12 all became heat, the skin would be at about 20,000 °C, hotter than the surface of the Sun.
 
-This is a strong clue. If the reports are right, the craft isn't producing that power at all. Whatever moves it must need very little energy, or put its waste heat somewhere we can't see.
+This is a strong clue. If the reports are right, whatever moves the craft must need very little energy, waste almost none of it, or put its heat somewhere we can't see.
 
 ## Part 3: flying with nothing showing
 
@@ -78,7 +78,7 @@ In 2022 a team in Colorado measured differences in clock rate down to 7.6 parts 
 | Hidden hatch | Precision grinder, laser scanner, pressure test rig | Yes |
 | Sensors through the skin | Radar-transparent panels, cameras, a chamber for radio testing | Yes |
 | Cabin | Life support, as in a submarine or spacecraft | Yes |
-| Power | Batteries or fuel cells, limited to about 50 kW by the heat | Yes |
+| Power | Batteries, fuel cells or a small reactor (note 18), with no more than about 50 kW of waste heat | Yes |
 | Silent thrust | High-voltage supplies, electrode arrays, wind tunnel | Only for small, light craft |
 | Weak time bubble | Over 1,000 tonnes of lead or tungsten, the best atomic clocks | Nearly |
 | Massless layer | A billion times the LHC's energy density, held steady | No |
@@ -101,7 +101,7 @@ We could build something that **looks** exactly like a Tic Tac. We couldn't buil
 
 ## Open question
 
-If the craft can only lose about 50 kilowatts, what is the least energy a jump could possibly use?
+If the craft can only lose about 50 kilowatts of heat, what is the least energy a jump could possibly use? Note 17 works it out.
 
 ## Papers
 

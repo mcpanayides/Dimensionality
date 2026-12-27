@@ -20,6 +20,9 @@ Thought analysis on how different dimensions work on different axial planes, as 
 14. [Seen, but not touched](notes/14-seen-but-not-touched.md)
 15. [Light leaks](notes/15-light-leaks.md)
 16. [How would you build one?](notes/16-how-to-build-one.md)
+17. [The least energy for a jump](notes/17-the-least-energy-for-a-jump.md)
+18. [A reactor in the hull](notes/18-a-reactor-in-the-hull.md)
+19. [A layered hull](notes/19-a-layered-hull.md)
 
 Every paper used is listed in [REFERENCES.md](REFERENCES.md).
 
