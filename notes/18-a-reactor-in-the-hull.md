@@ -33,7 +33,7 @@ A 5-kilowatt cobalt battery, turning 6% of its heat into electricity, would need
 | MARVEL (US) | 85 kW | 10 kW | First chain reaction in December 2026, full power planned for late 2027 |
 | RAPID-L (Japan) | 5,000 kW | 200 kW | Design only |
 
-So the best match is a **10-kilowatt** reactor of the Kilopower type. It could fit in the craft. Its weight assumes the crew stay well away from it, though. With people a few metres away, the shield would have to be much heavier.
+So the best match is a **10-kilowatt** reactor of the Kilopower type. It could fit in the craft. Its weight assumes the crew stay well away from it, though. With people a few metres away, the shield would have to be much heavier. Note 25 puts it at 8 tonnes or more.
 
 ## The heat test
 

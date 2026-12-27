@@ -126,7 +126,7 @@ Three things follow.
 
 ## Open question
 
-Is there a way to link a whole object at once, so that its atoms never have to leave one another? A superconductor is the nearest thing we know, since its electrons already act as one.
+Is there a way to link a whole object at once, so that its atoms never have to leave one another? A superconductor is the nearest thing we know, since its electrons already act as one. Note 25 looks at what experiments say.
 
 ## Papers
 

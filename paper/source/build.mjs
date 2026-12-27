@@ -1,15 +1,16 @@
 // Turns paper.md, the figures and ../../REFERENCES.md into ../dimensionality.pdf.
 // Run: npm install, then npm run build. Needs Microsoft Edge or Chrome (set BROWSER to its path if it isn't found).
-import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from 'node:fs'
+import { readFileSync, writeFileSync, copyFileSync, mkdirSync, existsSync, rmSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { dirname, join } from 'node:path'
 import katex from 'katex'
 import { figs as A } from './figures-a.mjs'
 import { figs as B } from './figures-b.mjs'
+import { figs as C } from './figures-c.mjs'
 
-const here = dirname(fileURLToPath(import.meta.url)), out = join(here, 'build'), pdf = join(here, '..', 'dimensionality.pdf')
-const REPO = 'https://github.com/mcpanayides/Dimensionality/blob/main/', figs = { ...A, ...B }
+const here = dirname(fileURLToPath(import.meta.url)), out = join(here, 'build'), pdf = join(out, 'paper.pdf'), final = join(here, '..', 'dimensionality.pdf')
+const REPO = 'https://github.com/mcpanayides/Dimensionality/blob/main/', figs = { ...A, ...B, ...C }
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 const die = m => { throw new Error(m) }
 
@@ -103,14 +104,16 @@ const page = nums => `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf
 const browser = [process.env.BROWSER, 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', 'C:/Program Files/Google/Chrome/Application/chrome.exe', '/usr/bin/google-chrome', '/usr/bin/chromium', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'].find(p => p && existsSync(p)) ?? die('No browser found. Set BROWSER.')
 mkdirSync(out, { recursive: true })
 const html = join(out, 'paper.html')
-const print = nums => { writeFileSync(html, page(nums)); execFileSync(browser, ['--headless=new', '--disable-gpu', `--user-data-dir=${join(out, 'profile')}`, '--no-pdf-header-footer', '--generate-pdf-document-outline', '--virtual-time-budget=8000', `--print-to-pdf=${pdf}`, pathToFileURL(html).href], { stdio: 'ignore', timeout: 60000 }) }
+const print = nums => { rmSync(pdf, { force: true }); writeFileSync(html, page(nums)); execFileSync(browser, ['--headless=new', '--disable-gpu', `--user-data-dir=${join(out, 'profile')}`, '--no-pdf-header-footer', '--generate-pdf-document-outline', '--virtual-time-budget=8000', `--print-to-pdf=${pdf}`, pathToFileURL(html).href], { stdio: 'ignore', timeout: 60000 }); existsSync(pdf) || die('The browser made no PDF.') }
 print({})
 try { // second pass: read the page numbers back for the contents list
   const pages = execFileSync('pdftotext', ['-layout', pdf, '-'], { encoding: 'utf8', maxBuffer: 1e8 }).split('\f'), nums = {}
   const flat = pages.map(p => p.replace(/[’]/g, "'").replace(/\s+/g, ' '))
   for (const t of toc.concat({ n: '', title: 'References', id: 'references' })) { const want = `${t.n === 'A' ? 'Appendix' : t.n} ${t.title}`.trim(); for (let i = flat.length - 1; i > 0; i--) if (flat[i].includes(want)) { nums[t.id] = i + 1; if (t.id !== 'references') break; } }
+  if (!flat[1]?.includes('1 How to read this paper')) die('The contents list no longer fits on page 1, so its page numbers would be wrong.')
   if (Object.keys(nums).length) print(nums)
   console.log('pages', pages.length - 1, 'contents entries with a page number', Object.keys(nums).length, 'of', toc.length + 1)
-} catch (e) { console.log('Contents list left without page numbers:', e.message.split('\n')[0]) }
+} catch (e) { console.error('Contents list left without page numbers:', e.message.split('\n')[0]); process.exitCode = 1 }
 rmSync(join(out, 'profile'), { recursive: true, force: true })
+try { copyFileSync(pdf, final) } catch (e) { console.error(`Could not replace ${final} (${e.code}). Is it open in another program? The new version is ${pdf}`); process.exitCode = 1 }
 console.log('figures', Object.keys(num.fig).length, '| unused figures', Object.keys(figs).filter(k => !num.fig[k]).join(' ') || 'none', '| equations', Object.keys(num.eq).length, '| tables', Object.keys(num.tab).length, '| references', cited.length, 'of', Object.keys(refs).length)

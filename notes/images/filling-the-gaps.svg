@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="Segoe UI, Arial, sans-serif">
+<title>How far each idea is from what has been measured so far</title>
+<rect width="900" height="430" fill="#0d0f17"/>
+<text x="450" y="36" fill="#ffffff" font-size="19" text-anchor="middle">How far each idea is from what has been measured</text>
+<line x1="354" y1="62" x2="354" y2="354" stroke="#8c99ad" stroke-width="2"/>
+<text x="354" y="376" fill="#8c99ad" font-size="15" text-anchor="middle">1</text>
+<line x1="433" y1="62" x2="433" y2="354" stroke="#2a3245" stroke-width="1"/>
+<text x="433" y="376" fill="#8c99ad" font-size="15" text-anchor="middle">10¹⁰</text>
+<line x1="513" y1="62" x2="513" y2="354" stroke="#2a3245" stroke-width="1"/>
+<text x="513" y="376" fill="#8c99ad" font-size="15" text-anchor="middle">10²⁰</text>
+<line x1="592" y1="62" x2="592" y2="354" stroke="#2a3245" stroke-width="1"/>
+<text x="592" y="376" fill="#8c99ad" font-size="15" text-anchor="middle">10³⁰</text>
+<line x1="671" y1="62" x2="671" y2="354" stroke="#2a3245" stroke-width="1"/>
+<text x="671" y="376" fill="#8c99ad" font-size="15" text-anchor="middle">10⁴⁰</text>
+<line x1="751" y1="62" x2="751" y2="354" stroke="#2a3245" stroke-width="1"/>
+<text x="751" y="376" fill="#8c99ad" font-size="15" text-anchor="middle">10⁵⁰</text>
+<line x1="830" y1="62" x2="830" y2="354" stroke="#2a3245" stroke-width="1"/>
+<text x="830" y="376" fill="#8c99ad" font-size="15" text-anchor="middle">10⁶⁰</text>
+<text x="300" y="89" fill="#ffffff" font-size="16" text-anchor="end">Keep a neutron in tune</text><line x1="353.8" y1="84" x2="334.8" y2="84" stroke="#4dbff2" stroke-width="4"/><circle cx="334.8" cy="84" r="7" fill="#4dbff2"/>
+<text x="370" y="89" fill="#4dbff2" font-size="15" stroke="#0d0f17" stroke-width="5" paint-order="stroke">done, 250 times finer than needed</text>
+<text x="300" y="129" fill="#ffffff" font-size="16" text-anchor="end">Run a clock at half speed</text><line x1="353.8" y1="124" x2="344.6" y2="124" stroke="#4dbff2" stroke-width="4"/><circle cx="344.6" cy="124" r="7" fill="#4dbff2"/>
+<text x="370" y="129" fill="#4dbff2" font-size="15" stroke="#0d0f17" stroke-width="5" paint-order="stroke">done, 29 times slower</text>
+<text x="300" y="169" fill="#ffffff" font-size="16" text-anchor="end">Slow time inside a heavy ball</text><line x1="353.8" y1="164" x2="363.4" y2="164" stroke="#ff9e40" stroke-width="4"/><circle cx="363.4" cy="164" r="7" fill="#ff9e40"/>
+<text x="379" y="169" fill="#ff9e40" font-size="15" stroke="#0d0f17" stroke-width="5" paint-order="stroke">16 times short</text>
+<text x="300" y="209" fill="#ffffff" font-size="16" text-anchor="end">Hover on silent ion wind</text><line x1="353.8" y1="204" x2="368.8" y2="204" stroke="#ff9e40" stroke-width="4"/><circle cx="368.8" cy="204" r="7" fill="#ff9e40"/>
+<text x="385" y="209" fill="#ff9e40" font-size="15" stroke="#0d0f17" stroke-width="5" paint-order="stroke">80 times short</text>
+<text x="300" y="249" fill="#ffffff" font-size="16" text-anchor="end">Switch off the Higgs field</text><line x1="353.8" y1="244" x2="425.6" y2="244" stroke="#ff9e40" stroke-width="4"/><circle cx="425.6" cy="244" r="7" fill="#ff9e40"/>
+<text x="442" y="249" fill="#ff9e40" font-size="15" stroke="#0d0f17" stroke-width="5" paint-order="stroke">a billion times short</text>
+<text x="300" y="289" fill="#ffffff" font-size="16" text-anchor="end">Move a craft as one quantum object</text><line x1="353.8" y1="284" x2="555.8" y2="284" stroke="#ff9e40" stroke-width="4"/><circle cx="555.8" cy="284" r="7" fill="#ff9e40"/>
+<text x="572" y="289" fill="#ff9e40" font-size="15" stroke="#0d0f17" stroke-width="5" paint-order="stroke">10²⁵ times short</text>
+<text x="300" y="329" fill="#ffffff" font-size="16" text-anchor="end">Hold a wormhole open</text><line x1="353.8" y1="324" x2="817.2" y2="324" stroke="#ff9e40" stroke-width="4"/><circle cx="817.2" cy="324" r="7" fill="#ff9e40"/>
+<text x="801" y="314" fill="#ff9e40" font-size="15" text-anchor="end">10⁵⁸ times short</text>
+<text x="450" y="410" fill="#8c99ad" font-size="15" text-anchor="middle">How many times more is needed than has been measured. Blue has already been reached.</text></svg>

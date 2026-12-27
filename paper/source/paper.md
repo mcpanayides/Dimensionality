@@ -1,14 +1,14 @@
 # From a point to a door
 ## What it would take to step outside our space and time
 Mia Christina Panayides
-Working paper, 27 December 2026. Not peer reviewed.
+Working paper, second version, 27 December 2026. Not peer reviewed.
 
 :::abstract
 This paper follows one question from its simplest form to its hardest: what would it take to step outside our own space and time? It begins with a single point, builds up to a fourth direction of space, and then asks which parts of known physics would let a person or a craft leave one place, or one moment, and arrive at another. Each step was checked against published work or calculated from standard equations, and the dead ends have been left in.
 
 Three results stand out. Travelling forwards in time is allowed, and moving fast is over 10^21 times cheaper than sitting inside something heavy. Stepping *beside* our space would explain more of the reported "Tic Tac" sightings than controlling mass would, although those reports have not been confirmed. And the cheapest way out that we found in print, a magnetic link to a neighbouring universe, would need only about 40 million joules if it exists. No experiment has seen it.
 
-If that link is real, energy is no longer the obstacle. The obstacle is keeping a whole solid object in tune, and getting all of its atoms to cross together.
+If that link is real, energy is no longer the obstacle. The obstacle is getting all the atoms of a solid to cross together. Laboratories already move solids as one thing, but only inside our own space. This version fills each gap, where it can be filled, with physics that has been measured. Seven gaps remain, and they are listed.
 :::
 
 # How to read this paper
@@ -23,7 +23,7 @@ Table: The four labels {#labels}
 | {O} | Calculated for this paper from standard equations. Not checked by anyone else. |
 | {S} | An idea that fits together, with no evidence for it yet. |
 
-The paper condenses 24 working notes, which hold the longer arguments. They are linked where they are used.
+The paper condenses 25 working notes, which hold the longer arguments. They are linked where they are used. Section {sec:filling-the-gaps} takes the weakest labels one by one and sets the closest measured physics beside them.
 
 # The shape of space and time
 
@@ -57,7 +57,7 @@ Gravity spreads out over the surface that surrounds a mass. With $D$ directions 
 
 $$F \propto \frac{1}{r^{\,D-1}}$$
 
-We measure an inverse square, so $D = 3$. With a fourth large direction, planets would have no stable orbits [@Tangherlini1963]. Any extra direction must therefore be tiny, or be something that ordinary matter can't enter. Physicists have proposed both [@Arkani-Hamed1998; @Randall1999]. The second is the idea of a **brane**: our universe as a sheet inside a larger space. The last part of this paper depends on it.
+We measure an inverse square, so $D = 3$. With a fourth large direction, planets would have no stable orbits [@Tangherlini1963]. Any extra direction must therefore be tiny, or be something that ordinary matter can't enter. Section {sec:a-direction-beside-our-own} gives the measured limits. Physicists have proposed both [@Arkani-Hamed1998; @Randall1999]. The second is the idea of a **brane**: our universe as a sheet inside a larger space. The last part of this paper depends on it.
 
 ## Time as a dimension {E}
 
@@ -75,7 +75,7 @@ Travelling forwards in time is real. A clock moving at speed $v$ runs slow by th
 
 $$k = \sqrt{1 - \frac{v^2}{c^2}}$$ {#dilation}
 
-At 99% of the speed of light, 10 years at home is 1.4 years on board. The same effect, at a much smaller size, has to be corrected for in GPS satellites.
+At 99% of the speed of light, 10 years at home is 1.4 years on board. The same effect, at a much smaller size, has to be corrected for in GPS satellites. In the laboratory it has been measured up to a factor of 29 [@Bailey1977].
 
 ## Trying to go back {T}
 
@@ -277,7 +277,7 @@ for 1 tesla through 100 cubic metres. That is within reach of ordinary engineeri
 
 {{fig resonance|A neutron with the strongest link that experiments still allow, by our estimate, driven by 1 tesla-metre. (a) In tune it crosses fully in 8.6 thousandths of a second. Out of tune it barely starts. (b) The match has to be good to about 5 × 10^{-13} electronvolts.}}
 
-**Nobody has seen this happen.** Experiments have looked for neutrons that vanish, or pass through walls [@Sarrazin2015; @Sarrazin2016; @Stasser2021; @Abel2021; @Ban2023]. The tightest limit puts the chance of a swap below 3 in 100 billion for each collision [@Almazán2022]. Those neutrons weren't tuned, so the idea survives, but any link must be weak.
+**Nobody has seen this happen.** Experiments have looked for neutrons that vanish, or pass through walls [@Sarrazin2015; @Sarrazin2016; @Stasser2021; @Abel2021; @Ban2023]. The tightest limit puts the chance of a swap below 3 in 100 billion for each collision [@Almazán2022]. Those neutrons weren't tuned, so the idea survives, but any link must be weak. A new search in 2026 narrowed it further (Section {sec:the-door-s-equation}).
 
 ## Gravity and tuning {O}
 
@@ -309,7 +309,119 @@ $$t \approx \frac{\pi\hbar\,U}{4\,(\hbar\Omega)^2}$$ {#pair}
 
 For a bond $U$ of 5 electronvolts and the link used above, two atoms would take about **6,000 years**, and every extra atom makes it far worse.
 
-This estimate assumes that each atom has its own separate link to the other sheet. If a whole object could be linked as one thing, the glue would stop mattering. That is now the most important open question in the project.
+This estimate assumes that each atom has its own separate link to the other sheet. If a whole object could be linked as one thing, the glue would stop mattering. Section {sec:the-glue-looked-at-again} looks at what experiments say about that.
+
+# Filling the gaps
+
+Parts of this paper have rested on speculation, or on our own estimates. This section takes each gap in turn and puts in the closest physics that has been measured ({note:25}). An experiment can't prove a theory for good. It can only test it, so here "established" means tested and passed. Where nothing tested fits, the gap stays open.
+
+{{fig reach|How far each idea is from what has been measured so far. Blue marks have been reached already. The scale is in powers of ten, so each gridline is ten billion times the last.}}
+
+## Slowing time {E}
+
+This gap is already filled. In 1971, atomic clocks flown round the world came home out of step with those that stayed, by the amount predicted [@Hafele1972]. At CERN, particles called muons were sent round a ring at 99.94% of the speed of light. They lasted **29 times** longer than they do at rest [@Bailey1977], which goes far beyond the half-speed clock we asked of the bubble. People do it too. By our sums, six months on the space station leaves someone 4 thousandths of a second younger than if they had stayed at home.
+
+Gravity's part has been measured as well. A clock runs faster when it is raised by just 33 centimetres [@Chou2010], and light from a star passing close to our galaxy's black hole arrives reddened, as it should [@Abuter2018].
+
+The nested bubble depends on something more subtle: time running slow in a place where there is no pull to feel. In 2022 atoms were put in two places at once, 25 centimetres apart, with a small ring of tungsten near one of them. The two halves fell out of step by more than the ring's pull could explain [@Overstreet2022]. So a mass changes time itself, as equation {eq:shell} needs. That makes the bubble sounder. It doesn't make it cheaper.
+
+## Seeing the past {E}
+
+Nothing tested sends a person or a message backwards. But the past can be *watched*, and more than once.
+
+{{fig replay|(a) A mass bends light, so one explosion can reach us by several routes that take different times. (b) Light from the supernova seen in 1572 also bounced off distant dust, and that light arrived in 2008.}}
+
+In November 2014 four images of one exploding star were found around a distant galaxy. Astronomers predicted that it would appear again nearby, and it did, 376 days after the first image [@Kelly2016; @Kelly2023]. In 2008 others recorded the light of the explosion that Tycho Brahe saw in 1572, after it had taken a detour by way of a dust cloud [@Krause2008]. This is the nearest real thing to a breach in the timeline: one event with several arrival times. It only replays. Nobody can be warned by it.
+
+Simple changes can also be **undone**. A pulse of radio waves can make a crowd of spinning nuclei retrace their steps and line up again [@Hahn1950], and hospital scanners rely on it. The clock on the wall keeps going forwards, though. Reports of time travel in the laboratory describe a *simulation*, with particles of light playing the part of a loop in time [@Ringbauer2014].
+
+Experiments have a little to say about fate, too. They rule out one kind of script, in which each particle carries its answers with it and nothing travels faster than light [@Hensen2015]. They don't rule out every kind.
+
+## A direction beside our own {E}
+
+Two measurements limit any hidden direction of space. Up close, gravity keeps to its inverse square law down to 52 millionths of a metre. A direction that is curled up must therefore have a radius below 30 millionths of a metre, which is thinner than a hair [@Lee2020]. Far away, gravitational waves from two colliding stars arrived at the strength expected if they had spread through three directions of space and no more [@Pardo2018].
+
+{{fig beside|(a) What gravity allows, for the simplest kind of curled-up direction. (b) Lasers can move an atom between its own internal states, just as if it were stepping along an extra direction.}}
+
+A fourth direction can be *imitated*, however. An atom has a set of internal states, and laser light can move it from one to the next, as if along a row of places. The equations are the same as for a real direction. Experiments built in this way have shown effects that belong to a space with four directions [@Lohse2018; @Bouhiron2024]. It is also a close, tested relative of the magnetic door, since it too is a swap between states, driven by a tuned field. The difference is that the atom never leaves the room.
+
+## Passing through things {E}
+
+Something that can be there without being touched isn't strange at all. Some 65 billion **neutrinos** from the Sun cross every square centimetre of you each second [@Agostini2018], and nearly all would pass through a light-year of lead. When two clusters of galaxies collided, their gas crashed together while most of their mass sailed straight on [@Clowe2006]. That mass is dark matter, and nobody knows what it is made of.
+
+Ordinary atoms can do it as well, in special conditions. Wisps of lithium close to absolute zero have been seen to pass through one another [@Nguyen2014]. In potassium, a magnetic field has been used to turn the effect of the atoms on each other down almost to nothing [@Fattori2008]. So a magnet that lets matter pass through matter is real, for a thin, very cold gas.
+
+It won't work for a solid craft in air. Two electrons can't share the same state, and that rule is what makes solid matter take up space. Here there is a proof in the strict, mathematical sense [@Lieb1976]. It is why the craft in Section {sec:beside-our-space} had to go beside our space, and couldn't simply be made ghostly within it.
+
+## Arriving without travelling {E}
+
+Something does vanish here and appear there without crossing the space between. It is called **quantum teleportation**. It was proposed in 1993 [@Bennett1993], done in 1997 [@Bouwmeester1997], and stretched to 1,400 km in 2017, from the ground to a satellite [@Ren2017]. It isn't only for light. In 2021 a pattern was moved on to a pair of tiny silicon beams, each made of billions of atoms [@Fiaschi2021].
+
+{{fig teleport|How teleportation works. Only the pattern moves. The matter it lands on has to be waiting at the far end.}}
+
+It fits the reported drop in one way, because no air has to be moved on the journey. It fails in three others:
+
+- New matter has to be waiting at the far end, so a craft would need a blank copy of itself beside the sea.
+- It needs an ordinary signal, so it can't beat light.
+- The original is always wiped, because a quantum state can't be copied [@Wootters1982].
+
+There is also the amount to send. A person has about 6.5e27 atoms. Even with only two bits for each, which is far too few, one of the fastest optical fibre links yet tested, at [22.9 million billion bits a second](https://www.nict.go.jp/en/press/2023/11/30-1.html), would take 18,000 years.
+
+## The door's equation {E}
+
+Equation {eq:rabi} isn't special to the door. **Neutrinos** obey it. They come in three types, and change from one to another as they travel. This was seen in 1998 [@Fukuda1998], confirmed in 2002 [@Ahmad2002], and measured in detail with neutrinos from reactors (Figure {fig:swap}) [@Abe2008]. So particles really do swap between linked states and back. What hasn't been seen is a state that lies in another sheet.
+
+Two of the door's other parts have been tested too:
+
+- **The field.** In 1986 electrons were shifted by a magnet whose field was sealed away from them [@Tonomura1986]. What counted was the magnetism their paths went round, which is what $A$ describes. The door needs more than that: a *difference* in $A$ between the two sheets.
+- **The tuning.** Neutrons bouncing on a mirror have been stepped between energy levels, with a resolution of 2e-15 electronvolts [@Nesvizhevsky2002; @Cronenberg2018]. For single neutrons, tuning isn't what stands in the way.
+
+The newest search came out in July 2026. A Swiss experiment looked for neutrons slipping into a mirror world, at field strengths from 5 to 109 millionths of a tesla. It found none, and ruled out nearly every setting at which earlier experiments had hinted at a signal [@Ayres2026]. Mirror matter is the version in which both sheets share gravity, so it is also the version in which a craft would have found crossing easiest.
+
+{{fig swap|(a) The chance that a neutrino from a reactor has changed type, calculated from the values measured by KamLAND. Compare it with Figure {fig:resonance}. (b) Neutron energies have been resolved 250 times more finely than the door would need.}}
+
+## The glue, looked at again {E}
+
+Section {sec:the-glue} asked whether a whole object could ever be handled as one thing. **Inside our own space, it can, and it is done routinely.**
+
+- In 1958 Mössbauer found that when an atom in a crystal gives off a gamma ray, the whole crystal can take the kick as a single body [@Mössbauer1958].
+- Whole objects have been sent more than one way at once, with every bond intact: 60 atoms in 1999, and 7,000 in 2026 [@Arndt1999; @Eibenberger2013; @Fein2019; @Pedalino2026].
+- A crystal of 16 millionths of a gram, with about 10^17 atoms, has been made to vibrate in two opposite ways at once [@Bild2023].
+
+{{fig oneness|(a) When every atom takes the same small step, the bonds never notice. (b) The record for sending one object more than one way at once. A craft has about 10^{29} atoms.}}
+
+The glue does no harm here, because the atoms move together through ordinary space in tiny steps. Our door was different. It moved each atom separately, in one jump, with nowhere in between. That is where the 6,000 years came from, and a third atom would make it 40 trillion times longer.
+
+The authors of the brane theory reach the same conclusion in another way. They say that each collision resets the crossing, much as watching a change can stop it, so they advise using lone neutrons kept away from everything [@Sarrazin2011]. That stopping effect has been measured [@Itano1990]. The glue is therefore no longer only our own worry.
+
+### What a door for solids would need {O}
+
+It would need two things: a real direction to move along, and a push that is the same on every atom. Measurements squeeze both. Gravity leaves less than 30 millionths of a metre of room. And matter seems to be fixed very firmly to our sheet. When protons collide at the Large Hadron Collider, with thousands of times the energy locked in their mass, no more energy goes missing than expected [@Aad2021]. Suppose it takes at least a thousand times a particle's own $mc^2$ to pull it free. For a 5-tonne craft that comes to 4.5e23 joules, or about 750 years of the whole world's energy use.
+
+## The crew's shield {O}
+
+Earlier we left the shield as unsolved. The physics is in fact well known, and the answer is a matter of weight. Four metres from a bare 43-kilowatt reactor, gamma rays alone would give a deadly dose in about five minutes. To bring a year on board down to 50 millisieverts, the yearly limit for radiation workers in the United States, the reactor needs about 24 centimetres of tungsten on every side, using [measured absorption figures](https://www.nist.gov/pml/x-ray-mass-attenuation-coefficients). That is roughly **8 tonnes**, before anything is added to stop neutrons. A 1991 study of a crewed Mars rover came to 8.6 tonnes for a reactor about twice as powerful, with a looser dose limit [@Morley1991].
+
+So a craft with a crew would weigh nearer 20 tonnes than 10. Shielding only the side that faces the cabin would be far lighter, but inside a closed hull the radiation would scatter back off the walls. The sensible craft carries instruments and no crew.
+
+:::key What tested physics would let you build
+A white, sealed, windowless craft with no crew. A light version could float on helium, and a heavy one could run for years on a small reactor. After six months in orbit its clock would come home a few thousandths of a second behind ours, which makes it a true, if feeble, time machine. In the laboratory beside it, a bottle of cold neutrons would keep looking for the door. It couldn't jump, pass through air, or go back.
+:::
+
+## What stays empty
+
+Some gaps can't be filled. Table {tab:empty} gives the closest tested physics for each.
+
+Table: The gaps that remain {#empty}
+| Gap | Closest tested physics | What is still missing |
+|---|---|---|
+| Going back in time | Old light seen again; spins made to retrace their steps | Any way to send a person or a message back |
+| Holding a wormhole open | The Casimir force between metal plates [@Bressi2002], which theory links to a trace of negative energy | About 10^58 times more, and theory limits how it can be gathered [@Ford1996] |
+| Switching off the Higgs field | The field's link to mass is confirmed [@Aad2022], and collisions reach a billionth of the energy density needed | The other factor of a billion, held steady |
+| Changing a craft's mass | Atoms in laser light that move as if their mass were negative [@Khamehchi2017] | Any change to real mass |
+| Flying silently | A small aircraft flown on ion wind [@Xu2018] | About 80 times more lift from each square metre |
+| Another sheet beside ours | Searches with neutrons | Any sign of one |
+| Moving a solid out of our space | Solids moved as one within it | A way out that takes whole things |
 
 # Where we are
 
@@ -326,47 +438,53 @@ Table: The main obstacle at each stage {#moves}
 | Controlling mass | The air | Go beside our space, not through it |
 | Going beside our space | No known way out | A magnetic link |
 | Magnetic door | Gravity puts the craft out of tune | Hold it up evenly, or go where gravity cancels |
-| **Now** | **The bonds between atoms** | **Open** |
+| **Now** | **The bonds between atoms** | **Open: a door that takes whole things** |
 
 Table {tab:status} sums up the answers so far.
 
 Table: What we can and can't say {#status}
 | Statement | Status |
 |---|---|
-| Time travel forwards is possible | Yes, and measured |
+| Time travel forwards is possible | Yes, and measured up to a factor of 29 |
+| Time can run slow where no pull is felt | Yes. The effect behind it was measured in 2022 |
 | A heavy bubble would slow time inside | Yes in theory, at a hopeless cost |
-| Anything can travel backwards | Not by any method known to work |
-| The hull, reactor and coil could be built | Yes, as separate parts. The crew's shield is unsolved |
+| Anything can travel backwards | Not by any method known to work. Old light can be seen again |
+| The hull, reactor and coil could be built | Yes, as separate parts. A crew's shield would add 8 tonnes or more |
 | Another sheet exists beside ours | Unknown. Every search has found nothing |
 | A neutron could cross to it | Only if the sheet exists. Can be tested now |
-| A solid craft could cross to it | Not by any route we have found |
+| A solid can be handled as one thing | Yes, inside our own space |
+| A solid craft could cross to another sheet | Not by any route we have found |
 | The Tic Tac reports show any of this | No. They are unconfirmed |
 
 ## What to do next
 
-The useful step is an experiment, not a craft. Each test below is worth doing only if the one before it says yes, and any "no" is a real answer.
-
-{{fig plan|A plan that can fail. The first test uses methods that laboratories already have. We haven't come across a search that cancels the tilt first, though we haven't looked through all of them.}}
+The useful step is an experiment, not a craft. Figure {fig:plan} sets out five tests. Each is worth doing only if the one before it says yes, and any "no" is a real answer.
 
 Two other projects don't depend on the door at all. A helium-filled white shell of the same shape, filmed by radar, infrared and ordinary cameras at known distances, would show what a plain object looks like to each of them. And a clock inside a lead ball 3 metres in radius should run slow by 5 parts in 10^22, about 16 times too small for the best comparison made so far [@Bothwell2022]. A bigger ball and a better clock could make a real, if tiny, time bubble.
+
+{{fig plan|A plan that can fail. The first test uses methods that laboratories already have. We haven't come across a search that cancels the tilt first, though we haven't looked through all of them.}}
 
 ## Limits and corrections
 
 This work should be read with some care.
 
 - It hasn't been reviewed by a physicist. Results marked {O} are ours alone.
-- Many of the papers cited were read only as abstracts, and a few only as publication details. The search for earlier work was short.
+- Many of the papers cited were read only as abstracts, and some only as publication details. The search for earlier work was short.
 - The strength of the magnetic link is our estimate from published limits. If the true link is weaker, every crossing is slower and every tuning finer.
 - The link was worked out for single particles. Using it for atoms, let alone solids, goes beyond the published theory.
 - Rough engineering figures, such as the wall's weight, could easily be out by a factor of two.
 
-We also made mistakes along the way, and fixed them. The bubble's layer was first given as 0.73 millimetres, because we had left out its own gravity. The 50-kilowatt limit was first described as a limit on power, when it is a limit on waste heat. The craft's weight was called the main problem, when power per kilogram is. And the magnetic door was first described without saying that it assumed separate gravity in the other sheet.
+The labels in Section {sec:filling-the-gaps} need a word as well. Each measurement there is established. The step from it to a craft, a door or a time machine is ours.
+
+We also made mistakes along the way, and fixed them. The bubble's layer was first given as 0.73 millimetres, because we had left out its own gravity. The 50-kilowatt limit was first described as a limit on power, when it is a limit on waste heat. The craft's weight was called the main problem, when power per kilogram is. The magnetic door was first described without saying that it assumed separate gravity in the other sheet. And the first version of this paper called the crew's shield unsolved, when only its weight is a problem.
 
 ## Conclusion
 
 We started with a point that had no size, and asked what else might exist beside the space we can see. Known physics allows travel into the future, and prices it. It allows no way into the past that anyone knows how to build. It leaves a narrow opening for a way *out*: a neighbouring sheet, reached by a tuned magnetic field, at a cost a small reactor could pay in about an hour.
 
-That opening may well be closed. No experiment has found a neighbouring sheet, and a solid object seems to hold itself in place even if there is one. But the question has changed. It began as one that needed the energy of a planet, and it is now one that a laboratory could begin to answer with a bottle of cold neutrons.
+That opening may well be closed. No experiment has found a neighbouring sheet, the latest search has narrowed the gap again, and a solid object seems to hold itself in place even if there is one.
+
+Tested physics fills more of the story than we expected. Clocks have been slowed 29 times over. Old explosions have been watched twice. Patterns have been moved from place to place without crossing the space between, and whole solids have been handled as one thing. None of these is a way out, but each shows that part of the idea is sound. The question has changed too. It began as one that needed the energy of a planet, and it is now one that a laboratory could begin to answer with a bottle of cold neutrons.
 
 :::note About this paper
 The ideas and questions are the author's. The calculations, literature search, figures and drafting were done with Claude, an AI model made by Anthropic, working from the project's notes. The notes, the code for the simulations and the source of this paper are at [github.com/mcpanayides/Dimensionality](https://github.com/mcpanayides/Dimensionality).
@@ -385,3 +503,4 @@ Table: Assumptions behind the estimates {#values}
 | Link between the sheets, $g$ | 2e-6 per metre at most (our estimate) |
 | Magnetic vector potential, $A$ | 1 tesla-metre |
 | Mercury needed to shield one jump's worth of antimatter | About 7 t, for gamma rays only |
+| Crew's shield | 43 kW of heat, half the gamma rays escaping at 3 MeV, crew 4 m away, 0.05 Sv a year |
