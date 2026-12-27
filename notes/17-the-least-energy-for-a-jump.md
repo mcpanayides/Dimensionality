@@ -94,6 +94,8 @@ The jump itself is cheap. Being somewhere else costs almost nothing. All the exp
 
 That gives a way to judge any future idea for phasing. If it needs less than about 250 million joules of waste heat a jump, a cool, sealed Tic Tac could use it. If it relies on switching off the Higgs field, it misses by at least 22 powers of ten, unless almost every joule is handed back.
 
+Note 20 looks for a cheaper door.
+
 ## Open question
 
 A downward jump releases energy. If the craft couldn't store it or lose it as heat, where would it go, and would we see it?

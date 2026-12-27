@@ -90,7 +90,7 @@ In 2022 a team in Colorado measured differences in clock rate down to 7.6 parts 
 2. **Sealed hull.** Build the pressure vessel without a crew, with a hidden hatch and cameras for windows. Measure how much heat it can really lose.
 3. **Quiet flight.** Add ion-wind panels to the light version, and work on thrust for each square metre.
 4. **Clock test.** Separately, build the heavy ball and look for slowed time inside.
-5. **Field test.** Look for any change in mass near strong fields, using a precise balance. This is the Pais claim from note 13. If the answer is zero, the plan stops here.
+5. **Field test.** Look for any change in mass near strong fields, using a precise balance. This is the Pais claim from note 13. If the answer is zero, the plan stops here, unless the neutron test in note 20 finds something.
 6. **Bubble.** Only if stage 5 finds something new.
 
 Stage 1 is useful straight away. It would show exactly what an ordinary object of this shape looks like on each kind of sensor, which is what is needed to judge the real sightings.

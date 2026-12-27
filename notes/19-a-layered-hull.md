@@ -4,7 +4,7 @@
 
 Note 16's hull was plain carbon fibre. What if it had layers instead: a carbon fibre ceramic outside that takes the heat, pipes running through it to carry heat away, and a carbon fibre or metal shell inside that holds everything together? The outside could run hot while the crew stay cool.
 
-The short answer: **yes, this is a better hull**, and every layer already exists. It makes the 50-kilowatt reactor from note 18 practical, even in space. The limit then stops being heat and becomes **weight**.
+The short answer: **yes, this is a better hull**, and every layer already exists. It makes the 50-kilowatt reactor from note 18 practical, even in space. The limit then stops being heat and becomes **power for each kilogram**.
 
 ![A cut through the hull wall: white ceramic skin, heat pipes, insulation, carbon fibre pressure shell and cool cabin, with a pipe carrying reactor heat straight to the skin](images/hull-layers.svg)
 
@@ -66,6 +66,22 @@ Two catches come with that number:
 
 So heat was hiding the next problem. Now the reactor has to get lighter.
 
+## Is being heavy really a problem?
+
+SpaceX's Starship is far heavier and still flies. Its upper stage alone weighs roughly 85 to 126 tonnes **empty**, depending on the version and the estimate. So a craft of 10 tonnes, or even 60, isn't too heavy to build. At 60 tonnes, ours would still be lighter than water for its size.
+
+Whether the weight matters depends on how the craft moves:
+
+- **Phasing doesn't mind.** Pushing the air aside costs the same 8 million joules at any weight, because it depends on size. Changes in height do cost more.
+- **Hovering minds a lot.** Starship lifts itself with enormous engines, burning over 1,000 tonnes of fuel in minutes. A silent, sealed craft has no such engine. At 60 tonnes, the ion wind from note 16 would be about 900 times too weak, up from 80.
+- **Climbing on reactor power is slow at any size.** The fastest possible climb is the power for each kilogram, divided by gravity, g:
+
+$$v_{\text{max}} = \frac{P/m}{g}$$
+
+At NASA's best figure of 6.5 watts per kilogram, that is 0.66 metres a second, or 25 minutes for each kilometre. This is for a craft that is nothing but reactor. A bigger reactor doesn't help, because it brings its own weight along.
+
+So the number to beat isn't total weight. It is **power for each kilogram**.
+
 ## Keeping the crew cool
 
 With the skin at 565 °C, about 18 kilowatts would still leak in through 10 centimetres of very good insulation with the air pumped out of it. Pumping that back out takes at least 35 kilowatts, and more like 70 with a real pump. At 160 °C, the leak is only about 5 kilowatts, and pumping it out is far easier.
@@ -109,7 +125,7 @@ This replaces note 16's hull:
 3. **Gap:** insulation with the air pumped out.
 4. **Inside:** a carbon fibre pressure shell, with titanium for the hatch ring and joints.
 
-It is the best hull we could build today. It solves heat for ordinary running, and shows that weight is the next thing to beat.
+It is the best hull we could build today. It solves heat for ordinary running, and shows that power for each kilogram is the next thing to beat.
 
 ## Open question
 
@@ -120,6 +136,7 @@ If the skin has to run warm, would a real craft show up on an infrared camera at
 - [Space Shuttle thermal protection system](https://en.wikipedia.org/wiki/Space_Shuttle_thermal_protection_system)
 - [NASA: Heat-Pipe-Cooled Leading Edges for Hypersonic Vehicles (Glass, 2006)](https://ntrs.nasa.gov/citations/20080014285)
 - [NASA: the Kilopower design, with watts per kilogram](https://ntrs.nasa.gov/citations/20170007986)
+- [Starship's empty weight, by version](https://en.wikipedia.org/wiki/SpaceX_Starship_%28spacecraft%29) and a [2026 paper's estimate for the newest one](https://www.nature.com/articles/s41598-026-82470-1)
 - [NASA summary of the Galileo probe's entry](https://ntrs.nasa.gov/api/citations/20200003199/downloads/20200003199.pdf)
 
 ## Papers
@@ -127,3 +144,4 @@ If the skin has to run warm, would a real craft show up on an infrared camera at
 - Milos, F. S. (1997). "Galileo Probe Heat Shield Ablation Experiment." *Journal of Spacecraft and Rockets 34, 705–713*. [doi:10.2514/2.3293](https://doi.org/10.2514/2.3293)
 - Krenkel, W. and Berndt, F. (2005). "C/C–SiC composites for space applications and advanced friction systems." *Materials Science and Engineering A 412, 177–181*. [doi:10.1016/j.msea.2005.08.204](https://doi.org/10.1016/j.msea.2005.08.204)
 - Fahrenholtz, W. G. and Hilmas, G. E. (2017). "Ultra-high temperature ceramics: Materials for extreme environments." *Scripta Materialia 129, 94–99*. [doi:10.1016/j.scriptamat.2016.10.018](https://doi.org/10.1016/j.scriptamat.2016.10.018)
+- Kingdon, J. (2026). "Using Starship to send heavy payloads directly to Europa." *Scientific Reports*. [doi:10.1038/s41598-026-82470-1](https://doi.org/10.1038/s41598-026-82470-1)

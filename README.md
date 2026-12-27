@@ -23,6 +23,10 @@ Thought analysis on how different dimensions work on different axial planes, as 
 17. [The least energy for a jump](notes/17-the-least-energy-for-a-jump.md)
 18. [A reactor in the hull](notes/18-a-reactor-in-the-hull.md)
 19. [A layered hull](notes/19-a-layered-hull.md)
+20. [A cheaper door](notes/20-a-cheaper-door.md)
+21. [Liquid mercury](notes/21-liquid-mercury.md)
+22. [Antimatter and mercury](notes/22-antimatter-and-mercury.md)
+23. [Antimercury](notes/23-antimercury.md)
 
 Every paper used is listed in [REFERENCES.md](REFERENCES.md).
 

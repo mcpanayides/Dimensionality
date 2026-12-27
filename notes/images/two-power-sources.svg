@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Segoe UI, Arial, sans-serif">
+<title>Two ways to power the jump coil</title>
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4dbff2"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff9e40"/></marker></defs>
+<rect width="900" height="470" fill="#0d0f17"/>
+<text x="40" y="46" fill="#4dbff2" font-size="18">The marathon runner: parts that exist, or nearly do</text>
+<rect x="40" y="70" width="180" height="76" rx="10" fill="#2a3245" stroke="#4dbff2" stroke-width="3"/><text x="130.0" y="104" fill="#ffffff" font-size="17" text-anchor="middle">Small reactor</text><text x="130.0" y="127" fill="#8c99ad" font-size="14" text-anchor="middle">10 kW, for years</text>
+<rect x="300" y="70" width="180" height="76" rx="10" fill="#2a3245" stroke="#4dbff2" stroke-width="3"/><text x="390.0" y="104" fill="#ffffff" font-size="17" text-anchor="middle">Onboard systems</text><text x="390.0" y="127" fill="#8c99ad" font-size="14" text-anchor="middle">cabin, sensors</text>
+<rect x="660" y="185" width="200" height="76" rx="10" fill="#2a3245" stroke="#4dbff2" stroke-width="3"/><text x="760.0" y="219" fill="#ffffff" font-size="17" text-anchor="middle">Superconducting coil</text><text x="760.0" y="242" fill="#8c99ad" font-size="14" text-anchor="middle">stores 40 million J</text>
+<path d="M220 108H296" stroke="#4dbff2" stroke-width="4" fill="none" marker-end="url(#b)"/>
+<path d="M130 146V223H656" stroke="#4dbff2" stroke-width="4" fill="none" marker-end="url(#b)"/>
+<text x="390" y="212" fill="#4dbff2" font-size="16" text-anchor="middle">charges the coil in about 67 minutes</text>
+<text x="40" y="306" fill="#ff9e40" font-size="18">The antimatter sprinter: far beyond today, and not needed</text>
+<rect x="40" y="330" width="180" height="76" rx="10" fill="#2a3245" stroke="#ff9e40" stroke-width="3"/><text x="130.0" y="364" fill="#ffffff" font-size="17" text-anchor="middle">Antimatter trap</text><text x="130.0" y="387" fill="#8c99ad" font-size="14" text-anchor="middle">0.22 millionths of a gram</text>
+<rect x="270" y="330" width="180" height="76" rx="10" fill="#2a3245" stroke="#ff9e40" stroke-width="3"/><text x="360.0" y="364" fill="#ffffff" font-size="17" text-anchor="middle">Liquid mercury core</text><text x="360.0" y="387" fill="#8c99ad" font-size="14" text-anchor="middle">target and 7-tonne shield</text>
+<rect x="500" y="330" width="130" height="76" rx="10" fill="#2a3245" stroke="#ff9e40" stroke-width="3"/><text x="565.0" y="364" fill="#ffffff" font-size="17" text-anchor="middle">Generator</text><text x="565.0" y="387" fill="#8c99ad" font-size="14" text-anchor="middle">heat to power</text>
+<path d="M220 368H266M450 368H496" stroke="#ff9e40" stroke-width="4" fill="none"/>
+<path d="M220 368H266" stroke="#ff9e40" stroke-width="4" fill="none" marker-end="url(#o)"/>
+<path d="M450 368H496" stroke="#ff9e40" stroke-width="4" fill="none" marker-end="url(#o)"/>
+<path d="M630 368H760V265" stroke="#ff9e40" stroke-width="4" stroke-dasharray="9 7" fill="none" marker-end="url(#o)"/>
+<path d="M760 185V112" stroke="#4dbff2" stroke-width="4" fill="none" marker-end="url(#b)"/>
+<text x="760" y="98" fill="#ffffff" font-size="18" text-anchor="middle">the jump, if the door exists</text>
+<text x="450" y="446" fill="#8c99ad" font-size="15" text-anchor="middle">Either way, the energy has to end up in the coil</text></svg>
