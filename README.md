@@ -19,6 +19,7 @@ Thought analysis on how different dimensions work on different axial planes, as 
 13. [What the released files say](notes/13-what-the-released-files-say.md)
 14. [Seen, but not touched](notes/14-seen-but-not-touched.md)
 15. [Light leaks](notes/15-light-leaks.md)
+16. [How would you build one?](notes/16-how-to-build-one.md)
 
 Every paper used is listed in [REFERENCES.md](REFERENCES.md).
 
