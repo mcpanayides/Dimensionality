@@ -63,4 +63,4 @@ It still needs a wormhole, and it still can't reach back to before the machine w
 
 ## Open question
 
-The bubble only works because it is heavy. Is there any way to slow time without gathering a planet's worth of energy, or is that simply the price of time?
+The bubble only works because it is heavy. Is there any way to slow time without gathering a planet's worth of energy, or is that simply the price of time? [Note 9](09-testing-it-in-our-solar-system.md) finds an answer.

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" font-family="Segoe UI, Arial, sans-serif">
+<title>The bubble's orbit between Mars and Jupiter</title>
+<rect width="900" height="580" fill="#0d0f17"/>
+<circle cx="290" cy="280" r="155" fill="none" stroke="#8c99ad" stroke-opacity="0.22" stroke-width="46"/>
+<circle cx="290" cy="280" r="50" fill="none" stroke="#4dbff2" stroke-width="2"/>
+<circle cx="290" cy="280" r="76" fill="none" stroke="#8c99ad" stroke-width="1.5"/>
+<circle cx="290" cy="280" r="155" fill="none" stroke="#ff9e40" stroke-width="3"/>
+<circle cx="290" cy="280" r="260" fill="none" stroke="#8c99ad" stroke-width="2"/>
+<circle cx="290" cy="280" r="10" fill="#ffe08a"/>
+<circle cx="325" cy="245" r="6" fill="#4dbff2"/>
+<circle cx="356" cy="318" r="5" fill="#8c99ad"/>
+<circle cx="441" cy="246" r="8" fill="#ff9e40"/>
+<circle cx="528" cy="386" r="12" fill="#8c99ad"/>
+<g stroke-width="1.2">
+<line x1="332" y1="241" x2="590" y2="130" stroke="#4dbff2"/>
+<line x1="450" y1="245" x2="590" y2="220" stroke="#ff9e40"/>
+<line x1="468" y1="300" x2="590" y2="312" stroke="#8c99ad"/>
+<line x1="541" y1="388" x2="590" y2="400" stroke="#8c99ad"/>
+</g>
+<g font-size="18">
+<text x="600" y="134" fill="#4dbff2">Earth, 1 AU</text>
+<text x="600" y="224" fill="#ff9e40">Bubble, 3.1 AU: half of Jupiter's mass</text>
+<text x="600" y="316" fill="#8c99ad">Shaded: asteroids cleared</text>
+<text x="600" y="406" fill="#ffffff">Jupiter, 5.2 AU</text>
+</g>
+<text x="290" y="566" fill="#8c99ad" font-size="15" text-anchor="middle">Orbits to scale, seen from above. The thin inner circle is Mars</text>
+</svg>

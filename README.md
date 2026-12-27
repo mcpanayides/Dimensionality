@@ -12,6 +12,7 @@ Thought analysis on how different dimensions work on different axial planes, as 
 6. [Offset lives, and a pocket to travel in](notes/06-offset-lives-and-pockets.md)
 7. [A bubble with no mass](notes/07-a-bubble-with-no-mass.md)
 8. [A bubble inside a bubble](notes/08-a-bubble-inside-a-bubble.md)
+9. [Testing it in our solar system](notes/09-testing-it-in-our-solar-system.md)
 
 ## Viewer
 
@@ -32,5 +33,7 @@ cargo run --release
 Drag to orbit, space to pause, left and right arrows to scrub through time, R to restart, Esc to quit.
 
 To redraw the pictures in the notes, run `cargo run --release -- --screenshots ../notes/images` from `engine`.
+
+To run the million-year solar system test from note 9, use `cargo run --release --example solar_system -- 1000000`. It takes about a minute.
 
 The 4D geometry is in [engine/src/space.rs](engine/src/space.rs).
