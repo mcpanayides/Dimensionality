@@ -78,3 +78,7 @@ Physicists have proposed both seriously. Neither has been detected.
 ## Open question
 
 Are we stuck at one position along w, or moving through it without realising?
+
+## Papers
+
+- Tangherlini, F. R. (1963). "Schwarzschild field in n dimensions and the dimensionality of space problem." *Il Nuovo Cimento 27, 636–651*. [doi:10.1007/BF02784569](https://doi.org/10.1007/BF02784569)

@@ -84,3 +84,8 @@ If such a bubble could beat light, a pair of trips could be arranged to arrive b
 ## Open question
 
 If every copy of you makes the same jump at the same moment, did anyone choose to go?
+
+## Papers
+
+- Hawking, S. W. (1992). "Chronology protection conjecture." *Physical Review D 46, 603–611*. [doi:10.1103/PhysRevD.46.603](https://doi.org/10.1103/PhysRevD.46.603)
+- Alcubierre, M. (1994). "The warp drive: hyper-fast travel within general relativity." *Classical and Quantum Gravity 11, L73–L77*. [doi:10.1088/0264-9381/11/5/001](https://doi.org/10.1088/0264-9381/11/5/001)

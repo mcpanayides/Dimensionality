@@ -3,7 +3,8 @@
 //!
 //!     cargo run --release --example solar_system -- 200000
 //!
-//! The number is how many years to simulate. Method: Wisdom-Holman splitting
+//! The number is how many years to simulate. A second number sets the step in
+//! days (8 if left out); a smaller one checks that the answer doesn't depend on it. Method: Wisdom-Holman splitting
 //! in democratic heliocentric coordinates (each planet's orbit round the Sun is
 //! solved exactly, and the pulls between planets are added as small kicks).
 //! Left out: Mercury, moons, and relativity's tiny effect on the orbits.
@@ -15,7 +16,6 @@ type V3 = [f64; 3];
 
 const G: f64 = 0.01720209895 * 0.01720209895;
 const YEAR: f64 = 365.25;
-const STEP: f64 = 8.0;
 const BUBBLE_MASS: f64 = 1.0099e27 / 1.989e30;
 const BUBBLE_ORBIT: f64 = 3.1;
 
@@ -158,7 +158,7 @@ fn shape(b: &Body, p: V3) -> (f64, f64) {
     (a, e2.max(0.0).sqrt())
 }
 
-fn simulate(label: String, bubble_angle: Option<f64>, years: f64) -> String {
+fn simulate(label: String, bubble_angle: Option<f64>, years: f64, step_days: f64) -> String {
     let mut bodies: Vec<Body> = PLANETS
         .iter()
         .map(|&(name, ratio, orbit)| {
@@ -183,19 +183,19 @@ fn simulate(label: String, bubble_angle: Option<f64>, years: f64) -> String {
 
     let start_energy = energy(&bodies);
     let mut range = vec![(f64::MAX, f64::MIN, 0.0_f64); bodies.len()];
-    let steps = (years * YEAR / STEP) as u64;
+    let steps = (years * YEAR / step_days) as u64;
     let mut outcome = format!("all bound after {years:.0} years");
     'run: for step in 0..steps {
-        kick(&mut bodies, STEP / 2.0);
-        shift(&mut bodies, STEP / 2.0);
+        kick(&mut bodies, step_days / 2.0);
+        shift(&mut bodies, step_days / 2.0);
         for b in bodies.iter_mut() {
-            if !kepler(&mut b.pos, &mut b.vel, G, STEP) {
-                outcome = format!("{} thrown out after {:.0} years", b.name, step as f64 * STEP / YEAR);
+            if !kepler(&mut b.pos, &mut b.vel, G, step_days) {
+                outcome = format!("{} thrown out after {:.0} years", b.name, step as f64 * step_days / YEAR);
                 break 'run;
             }
         }
-        shift(&mut bodies, STEP / 2.0);
-        kick(&mut bodies, STEP / 2.0);
+        shift(&mut bodies, step_days / 2.0);
+        kick(&mut bodies, step_days / 2.0);
         if step % 500 == 0 {
             let p = momentum(&bodies);
             for (b, r) in bodies.iter().zip(range.iter_mut()) {
@@ -215,13 +215,14 @@ fn simulate(label: String, bubble_angle: Option<f64>, years: f64) -> String {
 
 fn main() {
     let years: f64 = std::env::args().nth(1).and_then(|a| a.parse().ok()).unwrap_or(20000.0);
+    let step_days: f64 = std::env::args().nth(2).and_then(|a| a.parse().ok()).unwrap_or(8.0);
     let mut runs = vec![("Today's solar system".to_string(), None)];
     for angle in [0.0, 90.0, 180.0, 270.0] {
         runs.push((format!("Bubble at {BUBBLE_ORBIT} AU, starting angle {angle}"), Some(angle)));
     }
     let threads: Vec<_> = runs
         .into_iter()
-        .map(|(label, angle)| std::thread::spawn(move || simulate(label, angle, years)))
+        .map(|(label, angle)| std::thread::spawn(move || simulate(label, angle, years, step_days)))
         .collect();
     for t in threads {
         println!("{}", t.join().unwrap());

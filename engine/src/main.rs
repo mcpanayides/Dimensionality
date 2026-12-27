@@ -1,5 +1,8 @@
+mod compare;
+mod machine;
 mod space;
 
+use compare::Compare;
 use macroquad::prelude::*;
 use space::{ball_slice, flatten, rotate, sweep, V4, W, X, Y, Z};
 use std::f32::consts::{PI, TAU};
@@ -20,13 +23,15 @@ enum Scene {
     Tesseract,
     Ball,
     Worldline,
+    Machines,
 }
 
-const SCENES: [(Scene, KeyCode, &str, &str); 4] = [
+const SCENES: [(Scene, KeyCode, &str, &str); 5] = [
     (Scene::Sweep, KeyCode::Key1, "sweep", "Each dimension is the last one, swept in a new direction"),
     (Scene::Tesseract, KeyCode::Key2, "tesseract", "Nothing is collapsing: both shapes are rigid, only their shadows change"),
     (Scene::Ball, KeyCode::Key3, "ball", "A 4D ball passing through our space"),
     (Scene::Worldline, KeyCode::Key4, "worldline", "Points have no size, but their histories have length"),
+    (Scene::Machines, KeyCode::Key5, "machines", "Two ways to the future: move fast, or sit inside something heavy"),
 ];
 
 /// Places flattened points on part of the screen, seen from an orbiting angle.
@@ -101,7 +106,7 @@ fn centred(text: &str, x: f32, y: f32, size: f32, color: Color) {
     draw_text(text, x - width / 2.0, y, size, color);
 }
 
-fn draw_scene(scene: Scene, time: f32, yaw: f32, pitch: f32) {
+fn draw_scene(scene: Scene, time: f32, yaw: f32, pitch: f32, machines: &Compare) {
     let (w, h) = (screen_width(), screen_height());
     let unit = w.min(h * 1.5);
     let view = |x: f32, scale: f32| View {
@@ -113,6 +118,7 @@ fn draw_scene(scene: Scene, time: f32, yaw: f32, pitch: f32) {
     let label_y = h * 0.87;
 
     match scene {
+        Scene::Machines => machines.draw(),
         Scene::Sweep => {
             // One second as a point, two seconds per sweep, then hold the result.
             let t = ((time % 12.0) - 1.0).max(0.0) / 2.0;
@@ -213,12 +219,17 @@ fn draw_scene(scene: Scene, time: f32, yaw: f32, pitch: f32) {
     }
 }
 
-fn draw_frame(index: usize, time: f32, yaw: f32, pitch: f32) {
+fn draw_frame(index: usize, time: f32, yaw: f32, pitch: f32, machines: &Compare) {
     clear_background(BACKGROUND);
-    draw_scene(SCENES[index].0, time, yaw, pitch);
+    draw_scene(SCENES[index].0, time, yaw, pitch, machines);
     draw_text(SCENES[index].3, 24.0, 42.0, 30.0, WHITE);
+    let keys = if SCENES[index].0 == Scene::Machines {
+        "1-5 scene   drag the sliders   M match bubble to ship   space pause   left/right scrub   R restart   Esc quit"
+    } else {
+        "1-5 scene   drag to orbit   space pause   left/right scrub   R restart   Esc quit"
+    };
     draw_text(
-        "1-4 scene   drag to orbit   space pause   left/right scrub   R restart   Esc quit",
+        keys,
         24.0,
         screen_height() - 22.0,
         20.0,
@@ -249,10 +260,25 @@ async fn main() {
             std::process::exit(2);
         };
         next_frame().await;
-        for (i, time) in [11.0, 1.1, 2.9, 7.0].into_iter().enumerate() {
-            draw_frame(i, time, START_YAW, START_PITCH);
+        let mut fast = Compare::new();
+        fast.set_speed(0.90);
+        fast.match_ship();
+        fast.advance(7.0);
+        let mut collapsed = Compare::new();
+        collapsed.set_thickness(0.0025);
+        collapsed.advance(7.0);
+        let shots = [
+            (0, 11.0, "sweep", &fast),
+            (1, 1.1, "tesseract", &fast),
+            (2, 2.9, "ball", &fast),
+            (3, 7.0, "worldline", &fast),
+            (4, 0.0, "machines", &fast),
+            (4, 0.0, "machines-collapsed", &collapsed),
+        ];
+        for (scene, time, name, machines) in shots {
+            draw_frame(scene, time, START_YAW, START_PITCH, machines);
             set_default_camera(); // flushes the drawing so it can be read back
-            get_screen_data().export_png(&format!("{folder}/{}.png", SCENES[i].2));
+            get_screen_data().export_png(&format!("{folder}/{name}.png"));
             next_frame().await;
         }
         return;
@@ -261,11 +287,13 @@ async fn main() {
     let (mut index, mut time, mut paused) = (0, 0.0_f32, false);
     let (mut yaw, mut pitch) = (START_YAW, START_PITCH);
     let mut last_mouse = mouse_position();
+    let mut machines = Compare::new();
 
     while !is_key_pressed(KeyCode::Escape) {
         for (i, scene) in SCENES.iter().enumerate() {
             if is_key_pressed(scene.1) {
                 (index, time) = (i, 0.0);
+                machines.restart_clocks();
             }
         }
         if is_key_pressed(KeyCode::Space) {
@@ -273,9 +301,14 @@ async fn main() {
         }
         if is_key_pressed(KeyCode::R) {
             (time, yaw, pitch) = (0.0, START_YAW, START_PITCH);
+            machines.restart_clocks();
+        }
+        if is_key_pressed(KeyCode::M) {
+            machines.match_ship();
         }
 
         let dt = get_frame_time();
+        let before = time;
         if is_key_down(KeyCode::Right) {
             time += dt * 2.0;
         } else if is_key_down(KeyCode::Left) {
@@ -285,13 +318,16 @@ async fn main() {
         }
 
         let mouse = mouse_position();
-        if is_mouse_button_down(MouseButton::Left) {
+        if SCENES[index].0 == Scene::Machines {
+            machines.mouse();
+            machines.advance((time - before) as f64);
+        } else if is_mouse_button_down(MouseButton::Left) {
             yaw += (mouse.0 - last_mouse.0) * 0.008;
             pitch = (pitch + (mouse.1 - last_mouse.1) * 0.008).clamp(-1.5, 1.5);
         }
         last_mouse = mouse;
 
-        draw_frame(index, time, yaw, pitch);
+        draw_frame(index, time, yaw, pitch, &machines);
         next_frame().await;
     }
 }

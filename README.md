@@ -13,6 +13,14 @@ Thought analysis on how different dimensions work on different axial planes, as 
 7. [A bubble with no mass](notes/07-a-bubble-with-no-mass.md)
 8. [A bubble inside a bubble](notes/08-a-bubble-inside-a-bubble.md)
 9. [Testing it in our solar system](notes/09-testing-it-in-our-solar-system.md)
+10. [Go faster, or build a heavier bubble?](notes/10-faster-or-heavier.md)
+11. [Who else has worked on this?](notes/11-who-else-has-tried-this.md)
+12. [Tic Tacs and controlling mass](notes/12-tic-tacs-and-mass-control.md)
+13. [What the released files say](notes/13-what-the-released-files-say.md)
+14. [Seen, but not touched](notes/14-seen-but-not-touched.md)
+15. [Light leaks](notes/15-light-leaks.md)
+
+Every paper used is listed in [REFERENCES.md](REFERENCES.md).
 
 ## Viewer
 
@@ -29,11 +37,12 @@ cargo run --release
 | 2 | A turning cube and a turning tesseract, as shadows |
 | 3 | A 4D ball passing through 3D space |
 | 4 | Points tracing worldlines through time |
+| 5 | A fast ship against the nested bubble, with clocks, sliders and energy costs |
 
-Drag to orbit, space to pause, left and right arrows to scrub through time, R to restart, Esc to quit.
+Drag to orbit, or in scene 5 drag the sliders and press M to match the bubble to the ship. Space to pause, left and right arrows to scrub through time, R to restart, Esc to quit.
 
 To redraw the pictures in the notes, run `cargo run --release -- --screenshots ../notes/images` from `engine`.
 
 To run the million-year solar system test from note 9, use `cargo run --release --example solar_system -- 1000000`. It takes about a minute.
 
-The 4D geometry is in [engine/src/space.rs](engine/src/space.rs).
+The 4D geometry is in [engine/src/space.rs](engine/src/space.rs), and the time machine physics is in [engine/src/machine.rs](engine/src/machine.rs). Run `cargo test --all-targets` to check the calculations.

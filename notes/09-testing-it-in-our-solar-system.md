@@ -87,3 +87,11 @@ To run it again: `cargo run --release --example solar_system -- 1000000` from th
 ## Open question
 
 If the only thing that matters is the difference between two clocks, is there any such thing as time on its own, or only time compared with something else?
+
+## Papers
+
+- Wisdom, J. (1980). "The resonance overlap criterion and the onset of stochastic behavior in the restricted three-body problem." *The Astronomical Journal 85, 1122–1133*. [doi:10.1086/112778](https://doi.org/10.1086/112778)
+- Wisdom, J. and Holman, M. (1991). "Symplectic maps for the n-body problem." *The Astronomical Journal 102, 1528–1538*. [doi:10.1086/115978](https://doi.org/10.1086/115978)
+- Duncan, M. J., Levison, H. F. and Lee, M. H. (1998). "A Multiple Time Step Symplectic Algorithm for Integrating Close Encounters." *The Astronomical Journal 116, 2067–2077*. [doi:10.1086/300541](https://doi.org/10.1086/300541)
+
+Planet orbits come from NASA JPL: [Approximate Positions of the Planets](https://ssd.jpl.nasa.gov/planets/approx_pos.html).

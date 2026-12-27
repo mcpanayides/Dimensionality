@@ -85,3 +85,11 @@ If the singularity is a moment and not a place, what happens after it?
 - [National Geographic: the first picture of a black hole](https://www.nationalgeographic.com/science/article/first-picture-black-hole-revealed-m87-event-horizon-telescope-astrophysics)
 - [Event Horizon Telescope: how realistic are film black holes?](https://eventhorizontelescope.org/faq/how-realistic-are-movie-depictions-black-holes-eg-interstellar)
 - [Thorne and the effects team: the paper on the film's black hole](https://arxiv.org/abs/1502.03808)
+
+## Papers
+
+- Hawking, S. W. (1992). "Chronology protection conjecture." *Physical Review D 46, 603–611*. [doi:10.1103/PhysRevD.46.603](https://doi.org/10.1103/PhysRevD.46.603)
+- James, O., von Tunzelmann, E., Franklin, P. and Thorne, K. S. (2015). "Gravitational lensing by spinning black holes in astrophysics, and in the movie Interstellar." *Classical and Quantum Gravity 32, 065001*. [doi:10.1088/0264-9381/32/6/065001](https://doi.org/10.1088/0264-9381/32/6/065001), [arXiv:1502.03808](https://arxiv.org/abs/1502.03808)
+- Abbott, B. P. and others (LIGO and Virgo Collaborations) (2016). "Observation of Gravitational Waves from a Binary Black Hole Merger." *Physical Review Letters 116, 061102*. [doi:10.1103/PhysRevLett.116.061102](https://doi.org/10.1103/PhysRevLett.116.061102)
+- Event Horizon Telescope Collaboration (2019). "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole." *The Astrophysical Journal Letters 875, L1*. [doi:10.3847/2041-8213/ab0ec7](https://doi.org/10.3847/2041-8213/ab0ec7)
+- Event Horizon Telescope Collaboration (2022). "First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way." *The Astrophysical Journal Letters 930, L12*. [doi:10.3847/2041-8213/ac6674](https://doi.org/10.3847/2041-8213/ac6674)

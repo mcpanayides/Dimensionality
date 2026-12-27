@@ -24,11 +24,11 @@ For a bubble 2 metres in radius:
 
 | | Estimate |
 |---|---|
-| Layer thickness for time to run at half speed | 0.73 mm |
-| Mass of that layer | About 170 Earths, or half of Jupiter |
-| Thickness at which it falls inside its own horizon | About 1 mm |
+| Layer thickness for time to run at half speed | 0.98 mm |
+| Mass of the bubble, as felt from outside | About 170 Earths, or half of Jupiter |
+| Thickness at which it falls inside its own horizon | About 2 mm |
 
-The gap between a working machine and a black hole is about a quarter of a millimetre. These are rough figures. They count only the energy in the layer, not its pressure or whatever holds it in place.
+The gap between a working machine and a black hole is about a millimetre. These are rough figures. They allow for the layer's own gravity, but not for whatever would hold it in place. (An earlier version of this note gave 0.73 mm and 1 mm, because it left that gravity out. [Note 10](10-faster-or-heavier.md) explains the check.)
 
 ## Does the weight matter in space?
 
@@ -64,3 +64,8 @@ It still needs a wormhole, and it still can't reach back to before the machine w
 ## Open question
 
 The bubble only works because it is heavy. Is there any way to slow time without gathering a planet's worth of energy, or is that simply the price of time? [Note 9](09-testing-it-in-our-solar-system.md) finds an answer.
+
+## Papers
+
+- Israel, W. (1966). "Singular hypersurfaces and thin shells in general relativity." *Il Nuovo Cimento B 44, 1–14*. [doi:10.1007/BF02710419](https://doi.org/10.1007/BF02710419)
+- Frolov, V. P. and Novikov, I. D. (1990). "Physical effects in wormholes and time machines." *Physical Review D 42, 1057–1065*. [doi:10.1103/PhysRevD.42.1057](https://doi.org/10.1103/PhysRevD.42.1057)

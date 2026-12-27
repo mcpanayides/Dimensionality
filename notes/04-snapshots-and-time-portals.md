@@ -71,3 +71,9 @@ It also couldn't change the past. If someone comes out in year 1.4, they were al
 ## Open question
 
 If every snapshot exists and none is special, why does this one feel like now?
+
+## Papers
+
+- Morris, M. S. and Thorne, K. S. (1988). "Wormholes in spacetime and their use for interstellar travel: A tool for teaching general relativity." *American Journal of Physics 56, 395–412*. [doi:10.1119/1.15620](https://doi.org/10.1119/1.15620)
+- Morris, M. S., Thorne, K. S. and Yurtsever, U. (1988). "Wormholes, Time Machines, and the Weak Energy Condition." *Physical Review Letters 61, 1446–1449*. [doi:10.1103/PhysRevLett.61.1446](https://doi.org/10.1103/PhysRevLett.61.1446)
+- Hawking, S. W. (1992). "Chronology protection conjecture." *Physical Review D 46, 603–611*. [doi:10.1103/PhysRevD.46.603](https://doi.org/10.1103/PhysRevD.46.603)

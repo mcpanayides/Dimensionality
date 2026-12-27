@@ -81,3 +81,8 @@ If a bubble held truly nothing, with no mass, no light and nothing that could ch
 - [Blau, Guendelman and Guth: Dynamics of false-vacuum bubbles](https://scilit.net/publications/f04d6aaf3d0a72f4fcee398c7c7d0a2a)
 - [Aguirre and Johnson: on the stability of these bubbles](https://arxiv.org/abs/gr-qc/0508093)
 - [Higgs mechanism, including when the field switched on](https://en.wikipedia.org/wiki/Higgs_mechanism)
+
+## Papers
+
+- Blau, S. K., Guendelman, E. I. and Guth, A. H. (1987). "Dynamics of false-vacuum bubbles." *Physical Review D 35, 1747–1766*. [doi:10.1103/PhysRevD.35.1747](https://doi.org/10.1103/PhysRevD.35.1747)
+- Aguirre, A. and Johnson, M. C. (2005). "Dynamics and instability of false vacuum bubbles." *Physical Review D 72, 103525*. [doi:10.1103/PhysRevD.72.103525](https://doi.org/10.1103/PhysRevD.72.103525), [arXiv:gr-qc/0508093](https://arxiv.org/abs/gr-qc/0508093)
