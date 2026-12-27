@@ -27,8 +27,21 @@ Thought analysis on how different dimensions work on different axial planes, as 
 21. [Liquid mercury](notes/21-liquid-mercury.md)
 22. [Antimatter and mercury](notes/22-antimatter-and-mercury.md)
 23. [Antimercury](notes/23-antimercury.md)
+24. [Crossing in free fall](notes/24-crossing-in-free-fall.md)
 
 Every paper used is listed in [REFERENCES.md](REFERENCES.md).
+
+## Paper
+
+[From a point to a door](paper/dimensionality.pdf) brings the notes together in one illustrated paper: what has been worked out, what it would cost, and where the idea stands now.
+
+Its text is in [paper/source/paper.md](paper/source/paper.md), and the figures are calculated by the scripts beside it. To rebuild the PDF, with [Node.js](https://nodejs.org) and Edge or Chrome installed:
+
+```
+cd paper/source
+npm install
+npm run build
+```
 
 ## Viewer
 

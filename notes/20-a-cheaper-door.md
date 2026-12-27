@@ -76,7 +76,7 @@ It also fits the rest of the design: superconducting coils, a reactor to charge 
 
 **It hasn't been seen.** Neutrons have been tested repeatedly. In 2022 the STEREO experiment put the chance of a swap below 3 in 100 billion for each collision. That doesn't rule the idea out, because those neutrons weren't tuned, but it means g is small or the sheets aren't there.
 
-**The tuning has to be extraordinary.** We estimated the link from an early limit and the improvement since: about 2 × 10⁻⁶ per metre at most. With 1 tesla-metre, a neutron would take about 8 thousandths of a second to cross. It would have to stay tuned to about 5 × 10⁻¹³ electronvolts. Yet lifting a neutron by **one metre** on Earth changes its energy by 10⁻⁷ electronvolts, 200,000 times more. The top and bottom of the craft couldn't both be in tune.
+**The tuning has to be extraordinary.** We estimated the link from an early limit and the improvement since: about 2 × 10⁻⁶ per metre at most. With 1 tesla-metre, a neutron would take about 9 thousandths of a second to cross. It would have to stay tuned to about 5 × 10⁻¹³ electronvolts. Yet lifting a neutron by **one metre** on Earth changes its energy by 10⁻⁷ electronvolts, 200,000 times more. The top and bottom of the craft couldn't both be in tune. (This supposes that the other sheet doesn't share our gravity. Note 24 looks at both cases.)
 
 **Solid things keep resetting it.** Each knock from a neighbour starts the crossing again from nothing. Atoms in a solid are jostled trillions of times a second. That is why the authors chose very cold, isolated neutrons.
 
@@ -109,6 +109,8 @@ So note 16's plan should change. Replace the search for mass changes near strong
 ## Open question
 
 If the top and bottom of a craft are out of tune because of gravity, would crossing be easier in free fall, where everything on board is weightless?
+
+Note 24 works this out.
 
 ## Papers
 

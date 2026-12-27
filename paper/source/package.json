@@ -1,0 +1,7 @@
+{
+  "name": "dimensionality-paper",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "@fontsource/stix-two-text": "6.0.1", "katex": "0.19.4" }
+}

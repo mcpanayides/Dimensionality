@@ -1,1 +1,3 @@
 /engine/target/
+/paper/source/node_modules/
+/paper/source/build/
